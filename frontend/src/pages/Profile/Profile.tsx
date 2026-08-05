@@ -1,11 +1,20 @@
+import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useApp } from '../../context/AppContext';
 import { achievements, languages } from '../../data/mockData';
 
 const Profile: React.FC = () => {
-  const { user } = useApp();
+  const { user, setUser } = useApp();
+  const navigate = useNavigate();
 
   if (!user) return null;
+
+  const handleSignOut = () => {
+    localStorage.removeItem('token');
+    localStorage.removeItem('user');
+    setUser(null);
+    navigate('/login');
+  };
 
   const progressPercentage = (user.currentXP / user.xpToNextLevel) * 100;
   const learningLanguage = languages.find((lang) => lang.code === user.learningLanguage?.toLowerCase());
@@ -17,9 +26,20 @@ const Profile: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-display font-bold text-gray-800 dark:text-white">Profile</h1>
-        <p className="text-gray-500 dark:text-gray-400">Your learning progress</p>
+      <div className="flex items-center justify-between">
+        <div>
+          <h1 className="text-2xl font-display font-bold text-gray-800 dark:text-white">Profile</h1>
+          <p className="text-gray-500 dark:text-gray-400">Your learning progress</p>
+        </div>
+        <button
+          onClick={handleSignOut}
+          className="flex items-center gap-2 rounded-2xl bg-rose-50 px-4 py-2.5 text-xs font-semibold text-rose-600 transition hover:bg-rose-100 dark:bg-rose-950/40 dark:text-rose-300 dark:hover:bg-rose-900/50"
+        >
+          <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+          </svg>
+          Sign Out
+        </button>
       </div>
 
       {/* Profile Header */}

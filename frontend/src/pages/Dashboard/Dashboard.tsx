@@ -1,207 +1,231 @@
-import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
-import { useApp } from '../../context/AppContext';
-import { quickActions, languages } from '../../data/mockData';
+import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import { useApp } from "../../context/AppContext";
+import { quickActions } from "../../data/mockData";
+import { getCurrentLevel, getDashboardLevel, getLevelProgress, isLevelUnlocked, levelsConfig } from "../../learning/levelsConfig";
+import { getUnlockedCategories, languageLabels } from "../../learning/vocabularyData";
 
 const Dashboard: React.FC = () => {
-  const { user, dailyChallenge: challenge, completeChallenge } = useApp();
+  const { user, preferredLanguage, dailyChallenge, completeChallenge } = useApp();
+  const [animatedXP, setAnimatedXP] = useState(0);
+  const [localStreak, setLocalStreak] = useState(0);
 
   if (!user) return null;
 
-  const getGreeting = () => {
-    const hour = new Date().getHours();
-    if (hour < 12) return 'Good morning';
-    if (hour < 18) return 'Good afternoon';
-    return 'Good evening';
-  };
+  useEffect(() => {
+    const stored = Number(localStorage.getItem("localLearningStreak") || "0");
+    setLocalStreak(Number.isFinite(stored) ? stored : 0);
+  }, []);
 
-  const progressPercentage = (user.currentXP / user.xpToNextLevel) * 100;
-  const firstName = user.name.split(' ')[0];
-  const learningLanguage = languages.find((lang) => lang.code === user.learningLanguage?.toLowerCase());
-  const learningLanguageName = learningLanguage?.name || user.learningLanguage || 'Language';
-  const learningLanguageFlag = learningLanguage?.flag || '🌐';
+  useEffect(() => {
+    const target = user.totalXP;
+    let current = animatedXP;
+    let frame = 0;
 
-  const getActionIcon = (icon: string) => {
-    switch (icon) {
-      case 'book':
-        return (
-          <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-          </svg>
-        );
-      case 'camera':
-        return (
-          <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
-          </svg>
-        );
-      case 'microphone':
-        return (
-          <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
-          </svg>
-        );
-      case 'message':
-        return (
-          <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-          </svg>
-        );
-      default:
-        return null;
-    }
-  };
+    const tick = () => {
+      const delta = target - current;
+      if (Math.abs(delta) < 1) {
+        setAnimatedXP(target);
+        return;
+      }
+      current += delta * 0.18;
+      setAnimatedXP(Math.round(current));
+      frame = requestAnimationFrame(tick);
+    };
 
-  const handleCompleteChallenge = () => {
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [user.totalXP]);
+
+  const learningLevel = getCurrentLevel(user.totalXP);
+  const dashboardLevel = getDashboardLevel(user.totalXP);
+  const progress = getLevelProgress(user.totalXP);
+  const unlockedCategories = useMemo(
+    () => getUnlockedCategories(user.totalXP, getCurrentLevel),
+    [user.totalXP]
+  );
+
+  const onChallenge = () => {
     completeChallenge();
+    const next = localStreak + 1;
+    setLocalStreak(next);
+    localStorage.setItem("localLearningStreak", String(next));
   };
+
+  const levelRing = Math.min(100, Math.max(0, Math.round(progress.progressPercent)));
 
   return (
-    <div className="space-y-6">
-      {/* Greeting Section */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
-      >
-        <h1 className="text-2xl font-display font-bold text-gray-800 dark:text-white">
-          {getGreeting()}, {firstName}! 👋
-        </h1>
-        <p className="text-gray-500 dark:text-gray-400 mt-1">
-          Ready to learn some {learningLanguageName} today?
-        </p>
-      </motion.div>
-
-      {/* Stats Cards */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.1 }}
-        className="grid grid-cols-2 gap-4"
-      >
-        {/* XP Card */}
-        <div className="card p-4 bg-gradient-to-br from-primary-500 to-primary-600 text-white">
-          <div className="flex items-center gap-3 mb-2">
-            <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
-              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-              </svg>
-            </div>
-            <div>
-              <p className="text-sm text-primary-100">Total XP</p>
-              <p className="text-2xl font-bold">{user.totalXP}</p>
+    <div className="space-y-5 pb-2">
+      <section className="relative overflow-hidden rounded-[30px] border border-indigo-200/60 bg-gradient-to-br from-indigo-500 via-purple-500 to-cyan-500 p-6 text-white shadow-2xl shadow-indigo-500/25 dark:border-indigo-900/40">
+        <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-white/20 blur-3xl" />
+        <div className="absolute -bottom-20 -left-16 h-56 w-56 rounded-full bg-cyan-300/30 blur-3xl" />
+        <div className="relative z-10 flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl">
+            <p className="text-xs uppercase tracking-[0.25em] text-white/70">Dashboard</p>
+            <h1 className="mt-1 font-display text-3xl font-bold sm:text-4xl">Welcome back, {user.name || "Learner"}</h1>
+            <p className="mt-2 text-sm text-white/85 sm:text-base">
+              Keep momentum today. You are learning {languageLabels[preferredLanguage]} at Level {learningLevel}.
+            </p>
+            <div className="mt-4 inline-flex items-center gap-2 rounded-2xl border border-white/25 bg-white/15 px-3 py-2 text-sm">
+              <span className="inline-flex h-2 w-2 animate-pulse rounded-full bg-cyan-300 shadow-[0_0_16px_rgba(34,211,238,1)]" />
+              {dailyChallenge.completed ? "Daily challenge complete" : "Daily challenge ready"}
             </div>
           </div>
-          <div className="mt-2">
-            <div className="flex justify-between text-sm mb-1">
-              <span>Level {user.level}</span>
-              <span>{user.currentXP}/{user.xpToNextLevel}</span>
+
+          <div className="grid grid-cols-2 gap-3 sm:w-auto sm:grid-cols-3">
+            <div className="rounded-2xl border border-white/25 bg-white/12 p-3 backdrop-blur-md">
+              <p className="text-xs text-white/70">Total XP</p>
+              <p className="mt-1 text-2xl font-bold">{animatedXP}</p>
             </div>
-            <div className="h-2 bg-white/20 rounded-full overflow-hidden">
+            <div className="rounded-2xl border border-white/25 bg-white/12 p-3 backdrop-blur-md">
+              <p className="text-xs text-white/70">Streak</p>
+              <p className="mt-1 text-2xl font-bold">{localStreak}🔥</p>
+            </div>
+            <div className="col-span-2 rounded-2xl border border-white/25 bg-white/12 p-3 backdrop-blur-md sm:col-span-1">
+              <p className="text-xs text-white/70">Badge Level</p>
+              <p className="mt-1 text-2xl font-bold">{dashboardLevel}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="grid gap-4 xl:grid-cols-[1.4fr_1fr]">
+        <div className="card rounded-3xl p-5">
+          <div className="flex items-center justify-between">
+            <div>
+              <p className="text-xs uppercase tracking-[0.2em] text-gray-500 dark:text-gray-400">XP Progress</p>
+              <h2 className="font-display text-xl font-bold text-gray-900 dark:text-white">Level {learningLevel} Progress</h2>
+            </div>
+            <div className="relative h-20 w-20">
+              <svg className="h-full w-full -rotate-90" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="42" className="fill-none stroke-gray-200 dark:stroke-gray-700" strokeWidth="10" />
+                <motion.circle
+                  cx="50"
+                  cy="50"
+                  r="42"
+                  className="fill-none stroke-cyan-400"
+                  strokeWidth="10"
+                  strokeLinecap="round"
+                  initial={{ strokeDasharray: 264, strokeDashoffset: 264 }}
+                  animate={{ strokeDashoffset: 264 - (264 * levelRing) / 100 }}
+                  transition={{ duration: 0.38, ease: "easeInOut" }}
+                />
+              </svg>
+              <div className="absolute inset-0 flex items-center justify-center text-sm font-bold text-gray-900 dark:text-white">{levelRing}%</div>
+            </div>
+          </div>
+
+          <div className="mt-4 h-3 rounded-full bg-gray-200 dark:bg-gray-800">
+            <motion.div
+              initial={{ width: 0 }}
+              animate={{ width: `${progress.progressPercent}%` }}
+              transition={{ duration: 0.38, ease: "easeInOut" }}
+              className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-500"
+            />
+          </div>
+          <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
+            {progress.nextLevelXP ? `${progress.nextLevelXP} XP target` : "Max level reached"} • Need {progress.xpToNextLevel} XP
+          </p>
+
+          <div className="mt-4 grid grid-cols-2 gap-3">
+            {unlockedCategories.slice(0, 6).map((category) => (
+              <span
+                key={category}
+                className="rounded-2xl border border-indigo-200/60 bg-indigo-50/80 px-3 py-2 text-center text-xs font-semibold text-indigo-700 dark:border-indigo-800/60 dark:bg-indigo-900/30 dark:text-indigo-200"
+              >
+                {category}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <div className="card rounded-3xl p-5">
+          <p className="text-xs uppercase tracking-[0.2em] text-gray-500 dark:text-gray-400">Daily Challenge</p>
+          <h2 className="mt-1 font-display text-xl font-bold text-gray-900 dark:text-white">{dailyChallenge.title}</h2>
+          <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">Earn +{dailyChallenge.xpReward} XP and extend your streak today.</p>
+          <button
+            onClick={onChallenge}
+            className={`mt-4 w-full rounded-2xl px-4 py-3 text-sm font-semibold text-white transition ${
+              dailyChallenge.completed
+                ? "bg-emerald-500 shadow-lg shadow-emerald-500/30"
+                : "bg-gradient-to-r from-indigo-500 to-purple-500 shadow-lg shadow-indigo-500/35 hover:scale-[1.01]"
+            }`}
+          >
+            {dailyChallenge.completed ? "Completed" : "Start Challenge"}
+          </button>
+        </div>
+      </section>
+
+      <section className="card rounded-3xl p-5">
+        <div className="mb-4 flex items-center justify-between">
+          <h2 className="font-display text-xl font-bold text-gray-900 dark:text-white">Level Floors</h2>
+          <p className="text-xs uppercase tracking-[0.2em] text-gray-500 dark:text-gray-400">Locked previews</p>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
+          {levelsConfig.map((item) => {
+            const unlocked = isLevelUnlocked(user.totalXP, item.level);
+            return (
               <motion.div
-                className="h-full bg-white rounded-full"
-                initial={{ width: 0 }}
-                animate={{ width: `${progressPercentage}%` }}
-                transition={{ duration: 1, delay: 0.5 }}
-              />
-            </div>
-          </div>
+                key={item.level}
+                whileHover={{ y: -3 }}
+                transition={{ duration: 0.25, ease: "easeInOut" }}
+                className={`rounded-2xl border p-3 ${
+                  unlocked
+                    ? "border-cyan-200 bg-cyan-50/70 dark:border-cyan-800/50 dark:bg-cyan-900/20"
+                    : "border-gray-200 bg-gray-100/80 dark:border-gray-700 dark:bg-gray-900/65"
+                }`}
+              >
+                <div className="flex items-center justify-between">
+                  <p className="text-sm font-bold text-gray-900 dark:text-white">Level {item.level}</p>
+                  <span
+                    className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                      unlocked ? "bg-cyan-500 text-white" : "bg-gray-300 text-gray-700 dark:bg-gray-700 dark:text-gray-200"
+                    }`}
+                  >
+                    {unlocked ? "Open" : "Locked"}
+                  </span>
+                </div>
+                <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">{item.title}</p>
+                <p className="mt-2 text-xs font-semibold text-gray-600 dark:text-gray-300">{item.minXP} - {item.maxXP} XP</p>
+              </motion.div>
+            );
+          })}
         </div>
+      </section>
 
-        {/* Streak Card */}
-        <div className="card p-4 bg-gradient-to-br from-orange-500 to-red-500 text-white">
-          <div className="flex items-center gap-3 mb-2">
-            <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
-              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                <path fillRule="evenodd" d="M12.395 2.553a1 1 0 00-1.45-.385c-.345.23-.614.558-.822.88-.214.33-.403.713-.57 1.116-.334.804-.614 1.768-.84 2.734a31.365 31.365 0 00-.613 3.58 2.64 2.64 0 01-.945-1.067c-.328-.68-.398-1.534-.398-2.654A1 1 0 005.05 6.05 6.981 6.981 0 003 11a7 7 0 1011.95-4.95c-.592-.591-.98-.985-1.348-1.467-.363-.476-.724-1.063-1.207-2.03zM12.12 15.12A3 3 0 017 13s.879.5 2.5.5c0-1 .5-4 1.25-4.5.5 1 .786 1.293 1.371 1.879A2.99 2.99 0 0113 13a2.99 2.99 0 01-.879 2.121z" clipRule="evenodd" />
-              </svg>
-            </div>
-            <div>
-              <p className="text-sm text-orange-100">Day Streak</p>
-              <p className="text-2xl font-bold">{user.streak} 🔥</p>
-            </div>
-          </div>
-          <p className="text-sm text-orange-100">Keep it up!</p>
+      <section>
+        <div className="mb-3 flex items-center justify-between">
+          <h2 className="font-display text-xl font-bold text-gray-900 dark:text-white">Quick Actions</h2>
+          <p className="text-xs uppercase tracking-[0.2em] text-gray-500 dark:text-gray-400">Jump in</p>
         </div>
-      </motion.div>
-
-      {/* Daily Challenge */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.2 }}
-        className="card p-5"
-      >
-        <div className="flex items-center justify-between mb-4">
-          <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary-400 to-secondary-600 flex items-center justify-center text-white">
-              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-            </div>
-            <div>
-              <h3 className="font-semibold text-gray-800 dark:text-white">Daily Challenge</h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400">{challenge.xpReward} XP</p>
-            </div>
-          </div>
-          {challenge.completed ? (
-            <span className="px-3 py-1 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 rounded-full text-sm font-medium">
-              Completed ✓
-            </span>
-          ) : (
-            <button
-              onClick={handleCompleteChallenge}
-              className="px-4 py-2 bg-gradient-to-r from-secondary-500 to-secondary-600 text-white rounded-xl font-medium text-sm hover:shadow-lg transition-shadow"
-            >
-              Start
-            </button>
-          )}
-        </div>
-        <h4 className="font-medium text-gray-800 dark:text-white mb-1">{challenge.title}</h4>
-        <p className="text-sm text-gray-500 dark:text-gray-400">{challenge.description}</p>
-      </motion.div>
-
-      {/* Quick Actions */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.3 }}
-      >
-        <h2 className="text-lg font-semibold text-gray-800 dark:text-white mb-4">Quick Actions</h2>
-        <div className="grid grid-cols-2 gap-4">
-          {quickActions.map((action) => (
-            <Link
+        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          {quickActions.map((action, idx) => (
+            <motion.div
               key={action.id}
-              to={action.path}
-              className="card p-5 hover:shadow-lg transition-shadow group"
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.24, delay: idx * 0.04 }}
             >
-              <div className={`w-14 h-14 rounded-2xl ${action.color} flex items-center justify-center text-white mb-3 group-hover:scale-110 transition-transform`}>
-                {getActionIcon(action.icon)}
-              </div>
-              <h3 className="font-semibold text-gray-800 dark:text-white">{action.title}</h3>
-            </Link>
+              <Link
+                to={action.path}
+                className="group flex min-h-28 flex-col justify-between rounded-3xl border border-white/60 bg-white/75 p-4 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-indigo-500/20 dark:border-gray-700/70 dark:bg-gray-900/55"
+              >
+                <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-r from-indigo-500 to-purple-500 text-sm font-bold text-white">
+                  {action.title.charAt(0)}
+                </span>
+                <div>
+                  <p className="font-semibold text-gray-900 dark:text-white">{action.title}</p>
+                  <p className="text-xs text-gray-500 transition group-hover:text-indigo-500 dark:text-gray-400">Open module</p>
+                </div>
+              </Link>
+            </motion.div>
           ))}
         </div>
-      </motion.div>
-
-      {/* Learning Language Info */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.4 }}
-        className="card p-5 bg-gradient-to-r from-primary-500/10 to-secondary-500/10 border border-primary-200 dark:border-primary-800"
-      >
-        <div className="flex items-center gap-4">
-          <div className="text-4xl">{learningLanguageFlag}</div>
-          <div>
-            <h3 className="font-semibold text-gray-800 dark:text-white">Learning {learningLanguageName}</h3>
-            <p className="text-sm text-gray-500 dark:text-gray-400">12 lessons completed • 3 in progress</p>
-          </div>
-        </div>
-      </motion.div>
+      </section>
     </div>
   );
 };
 
 export default Dashboard;
+

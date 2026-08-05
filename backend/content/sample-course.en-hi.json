@@ -1,0 +1,134 @@
+{
+  "title": "English to Hindi Basics",
+  "description": "Starter lessons for everyday Hindi.",
+  "isPublished": true,
+  "fromLanguage": {
+    "code": "en",
+    "name": "English",
+    "script": "Latin"
+  },
+  "toLanguage": {
+    "code": "hi",
+    "name": "Hindi",
+    "script": "Devanagari"
+  },
+  "units": [
+    {
+      "order": 1,
+      "title": "Greetings and Essentials",
+      "description": "Basic words and polite expressions.",
+      "lessons": [
+        {
+          "order": 1,
+          "title": "Greetings",
+          "description": "Hello, goodbye, and common phrases.",
+          "exercises": [
+            {
+              "order": 1,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Hello' in Hindi?",
+              "choices": ["नमस्ते", "धन्यवाद", "माफ कीजिए", "कृपया"],
+              "answer": "नमस्ते",
+              "xp": 10
+            },
+            {
+              "order": 2,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Thank you' in Hindi?",
+              "choices": ["नमस्ते", "धन्यवाद", "हाँ", "नहीं"],
+              "answer": "धन्यवाद",
+              "xp": 10
+            },
+            {
+              "order": 3,
+              "type": "fill_blank",
+              "prompt": "Complete: कृ_____ (Please)",
+              "choices": [],
+              "answer": "पया",
+              "xp": 10
+            },
+            {
+              "order": 4,
+              "type": "translate_text",
+              "prompt": "Translate to Hindi: Sorry",
+              "choices": [],
+              "answer": "माफ कीजिए",
+              "xp": 12
+            },
+            {
+              "order": 5,
+              "type": "translate_text",
+              "prompt": "Translate to Hindi: Yes",
+              "choices": [],
+              "answer": "हाँ",
+              "xp": 10
+            },
+            {
+              "order": 6,
+              "type": "translate_text",
+              "prompt": "Translate to Hindi: No",
+              "choices": [],
+              "answer": "नहीं",
+              "xp": 10
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "title": "People and Daily Words",
+          "description": "Family and daily-use basics.",
+          "exercises": [
+            {
+              "order": 1,
+              "type": "mcq_meaning",
+              "prompt": "Choose Hindi for 'Mother'",
+              "choices": ["माँ", "पिता", "भाई", "बहन"],
+              "answer": "माँ",
+              "xp": 10
+            },
+            {
+              "order": 2,
+              "type": "mcq_meaning",
+              "prompt": "Choose Hindi for 'Father'",
+              "choices": ["माँ", "पिता", "बहन", "बेटा"],
+              "answer": "पिता",
+              "xp": 10
+            },
+            {
+              "order": 3,
+              "type": "translate_text",
+              "prompt": "Translate to Hindi: Water",
+              "choices": [],
+              "answer": "पानी",
+              "xp": 10
+            },
+            {
+              "order": 4,
+              "type": "translate_text",
+              "prompt": "Translate to Hindi: Food",
+              "choices": [],
+              "answer": "खाना",
+              "xp": 10
+            },
+            {
+              "order": 5,
+              "type": "fill_blank",
+              "prompt": "Complete: शुभ ____ (Good morning)",
+              "choices": [],
+              "answer": "प्रभात",
+              "xp": 12
+            },
+            {
+              "order": 6,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Good night' in Hindi?",
+              "choices": ["शुभ रात्रि", "शुभ संध्या", "शुभ प्रभात", "नमस्ते"],
+              "answer": "शुभ रात्रि",
+              "xp": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

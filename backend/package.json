@@ -5,7 +5,12 @@
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
-    "migrate:user-fields": "node scripts/backfillUserFields.js"
+    "migrate:user-fields": "node scripts/backfillUserFields.js",
+    "seed:course": "node scripts/importCourseContent.js content/sample-course.en-fr.json",
+    "seed:course:kn": "node scripts/importCourseContent.js content/sample-course.en-kn.json",
+    "seed:course:hi": "node scripts/importCourseContent.js content/sample-course.en-hi.json",
+    "seed:course:te": "node scripts/importCourseContent.js content/sample-course.en-te.json",
+    "seed:course:all-local": "npm run seed:course:kn && npm run seed:course:hi && npm run seed:course:te"
   },
   "keywords": [],
   "author": "",
@@ -17,7 +22,8 @@
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.2.1"
+    "mongoose": "^9.2.1",
+    "openai": "^4.104.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.11"

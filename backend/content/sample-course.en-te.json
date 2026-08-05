@@ -1,0 +1,134 @@
+{
+  "title": "English to Telugu Basics",
+  "description": "Starter lessons for everyday Telugu.",
+  "isPublished": true,
+  "fromLanguage": {
+    "code": "en",
+    "name": "English",
+    "script": "Latin"
+  },
+  "toLanguage": {
+    "code": "te",
+    "name": "Telugu",
+    "script": "Telugu"
+  },
+  "units": [
+    {
+      "order": 1,
+      "title": "Greetings and Essentials",
+      "description": "Basic words and polite expressions.",
+      "lessons": [
+        {
+          "order": 1,
+          "title": "Greetings",
+          "description": "Hello, goodbye, and common phrases.",
+          "exercises": [
+            {
+              "order": 1,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Hello' in Telugu?",
+              "choices": ["నమస్కారం", "ధన్యవాదాలు", "క్షమించండి", "దయచేసి"],
+              "answer": "నమస్కారం",
+              "xp": 10
+            },
+            {
+              "order": 2,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Thank you' in Telugu?",
+              "choices": ["నమస్కారం", "ధన్యవాదాలు", "అవును", "కాదు"],
+              "answer": "ధన్యవాదాలు",
+              "xp": 10
+            },
+            {
+              "order": 3,
+              "type": "fill_blank",
+              "prompt": "Complete: దయ_____ (Please)",
+              "choices": [],
+              "answer": "చేసి",
+              "xp": 10
+            },
+            {
+              "order": 4,
+              "type": "translate_text",
+              "prompt": "Translate to Telugu: Sorry",
+              "choices": [],
+              "answer": "క్షమించండి",
+              "xp": 12
+            },
+            {
+              "order": 5,
+              "type": "translate_text",
+              "prompt": "Translate to Telugu: Yes",
+              "choices": [],
+              "answer": "అవును",
+              "xp": 10
+            },
+            {
+              "order": 6,
+              "type": "translate_text",
+              "prompt": "Translate to Telugu: No",
+              "choices": [],
+              "answer": "కాదు",
+              "xp": 10
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "title": "People and Daily Words",
+          "description": "Family and daily-use basics.",
+          "exercises": [
+            {
+              "order": 1,
+              "type": "mcq_meaning",
+              "prompt": "Choose Telugu for 'Mother'",
+              "choices": ["అమ్మ", "నాన్న", "అన్న", "అక్క"],
+              "answer": "అమ్మ",
+              "xp": 10
+            },
+            {
+              "order": 2,
+              "type": "mcq_meaning",
+              "prompt": "Choose Telugu for 'Father'",
+              "choices": ["అమ్మ", "నాన్న", "చెల్లి", "తమ్ముడు"],
+              "answer": "నాన్న",
+              "xp": 10
+            },
+            {
+              "order": 3,
+              "type": "translate_text",
+              "prompt": "Translate to Telugu: Water",
+              "choices": [],
+              "answer": "నీరు",
+              "xp": 10
+            },
+            {
+              "order": 4,
+              "type": "translate_text",
+              "prompt": "Translate to Telugu: Food",
+              "choices": [],
+              "answer": "ఆహారం",
+              "xp": 10
+            },
+            {
+              "order": 5,
+              "type": "fill_blank",
+              "prompt": "Complete: శుభ _____ (Good morning)",
+              "choices": [],
+              "answer": "ఉదయం",
+              "xp": 12
+            },
+            {
+              "order": 6,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Good night' in Telugu?",
+              "choices": ["శుభ రాత్రి", "శుభ సాయంత్రం", "శుభ ఉదయం", "నమస్కారం"],
+              "answer": "శుభ రాత్రి",
+              "xp": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

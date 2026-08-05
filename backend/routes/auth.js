@@ -8,10 +8,10 @@ const JWT_SECRET = process.env.JWT_SECRET || "secretkey";
 const normalizeLanguage = (value, fallback) =>
   String(value || fallback).toLowerCase().trim();
 const normalizeUsername = (value) => String(value || "").trim();
-const startOfUtcDay = (date) =>
-  new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()));
-const dayDiffUtc = (fromDate, toDate) =>
-  Math.floor((startOfUtcDay(toDate).getTime() - startOfUtcDay(fromDate).getTime()) / 86400000);
+const startOfLocalDay = (date) =>
+  new Date(date.getFullYear(), date.getMonth(), date.getDate());
+const dayDiffLocal = (fromDate, toDate) =>
+  Math.floor((startOfLocalDay(toDate).getTime() - startOfLocalDay(fromDate).getTime()) / 86400000);
 
 const toFrontendUser = (user) => {
   const totalXP = user.xp || 0;
@@ -230,7 +230,7 @@ router.post("/progress/xp", authMiddleware, async (req, res) => {
       user.streak = (user.streak || 0) + 1;
       user.lastStreakAt = now;
     } else {
-      const daysSinceLastStreak = dayDiffUtc(new Date(user.lastStreakAt), now);
+      const daysSinceLastStreak = dayDiffLocal(new Date(user.lastStreakAt), now);
       if (daysSinceLastStreak === 1) {
         user.streak = (user.streak || 0) + 1;
         user.lastStreakAt = now;

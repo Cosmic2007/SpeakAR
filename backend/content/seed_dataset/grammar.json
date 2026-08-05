@@ -1,0 +1,4490 @@
+[
+  {
+    "id": "grammar-en-1",
+    "languageCode": "en",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in English",
+    "cefrLevel": "A1",
+    "explanation": "In English, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in English",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-2",
+    "languageCode": "en",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in English",
+    "cefrLevel": "A1",
+    "explanation": "In English, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in English",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-3",
+    "languageCode": "en",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in English",
+    "cefrLevel": "A1",
+    "explanation": "In English, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in English",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-4",
+    "languageCode": "en",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in English",
+    "cefrLevel": "A2",
+    "explanation": "In English, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in English",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-5",
+    "languageCode": "en",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in English",
+    "cefrLevel": "A2",
+    "explanation": "In English, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in English",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-6",
+    "languageCode": "en",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in English",
+    "cefrLevel": "B1",
+    "explanation": "In English, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in English",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-7",
+    "languageCode": "en",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in English",
+    "cefrLevel": "B1",
+    "explanation": "In English, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in English",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-8",
+    "languageCode": "en",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in English",
+    "cefrLevel": "B2",
+    "explanation": "In English, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in English",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-9",
+    "languageCode": "en",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in English",
+    "cefrLevel": "B2",
+    "explanation": "In English, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in English",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-10",
+    "languageCode": "en",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in English",
+    "cefrLevel": "C1",
+    "explanation": "In English, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in English",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-en-11",
+    "languageCode": "en",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in English",
+    "cefrLevel": "C2",
+    "explanation": "In English, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in English.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in English",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal English."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in English.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-12",
+    "languageCode": "es",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Spanish",
+    "cefrLevel": "A1",
+    "explanation": "In Spanish, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Spanish",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-13",
+    "languageCode": "es",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Spanish",
+    "cefrLevel": "A1",
+    "explanation": "In Spanish, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Spanish",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-14",
+    "languageCode": "es",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Spanish",
+    "cefrLevel": "A1",
+    "explanation": "In Spanish, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Spanish",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-15",
+    "languageCode": "es",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Spanish",
+    "cefrLevel": "A2",
+    "explanation": "In Spanish, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Spanish",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-16",
+    "languageCode": "es",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Spanish",
+    "cefrLevel": "A2",
+    "explanation": "In Spanish, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Spanish",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-17",
+    "languageCode": "es",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Spanish",
+    "cefrLevel": "B1",
+    "explanation": "In Spanish, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Spanish",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-18",
+    "languageCode": "es",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Spanish",
+    "cefrLevel": "B1",
+    "explanation": "In Spanish, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Spanish",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-19",
+    "languageCode": "es",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Spanish",
+    "cefrLevel": "B2",
+    "explanation": "In Spanish, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Spanish",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-20",
+    "languageCode": "es",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Spanish",
+    "cefrLevel": "B2",
+    "explanation": "In Spanish, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Spanish",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-21",
+    "languageCode": "es",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Spanish",
+    "cefrLevel": "C1",
+    "explanation": "In Spanish, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Spanish",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-es-22",
+    "languageCode": "es",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Spanish",
+    "cefrLevel": "C2",
+    "explanation": "In Spanish, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Spanish.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Spanish",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Spanish."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Spanish.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-23",
+    "languageCode": "fr",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in French",
+    "cefrLevel": "A1",
+    "explanation": "In French, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in French",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-24",
+    "languageCode": "fr",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in French",
+    "cefrLevel": "A1",
+    "explanation": "In French, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in French",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-25",
+    "languageCode": "fr",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in French",
+    "cefrLevel": "A1",
+    "explanation": "In French, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in French",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-26",
+    "languageCode": "fr",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in French",
+    "cefrLevel": "A2",
+    "explanation": "In French, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in French",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-27",
+    "languageCode": "fr",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in French",
+    "cefrLevel": "A2",
+    "explanation": "In French, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in French",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-28",
+    "languageCode": "fr",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in French",
+    "cefrLevel": "B1",
+    "explanation": "In French, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in French",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-29",
+    "languageCode": "fr",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in French",
+    "cefrLevel": "B1",
+    "explanation": "In French, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in French",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-30",
+    "languageCode": "fr",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in French",
+    "cefrLevel": "B2",
+    "explanation": "In French, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in French",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-31",
+    "languageCode": "fr",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in French",
+    "cefrLevel": "B2",
+    "explanation": "In French, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in French",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-32",
+    "languageCode": "fr",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in French",
+    "cefrLevel": "C1",
+    "explanation": "In French, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in French",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-fr-33",
+    "languageCode": "fr",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in French",
+    "cefrLevel": "C2",
+    "explanation": "In French, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in French.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in French",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal French."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in French.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-34",
+    "languageCode": "de",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in German",
+    "cefrLevel": "A1",
+    "explanation": "In German, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in German",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-35",
+    "languageCode": "de",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in German",
+    "cefrLevel": "A1",
+    "explanation": "In German, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in German",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-36",
+    "languageCode": "de",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in German",
+    "cefrLevel": "A1",
+    "explanation": "In German, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in German",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-37",
+    "languageCode": "de",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in German",
+    "cefrLevel": "A2",
+    "explanation": "In German, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in German",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-38",
+    "languageCode": "de",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in German",
+    "cefrLevel": "A2",
+    "explanation": "In German, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in German",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-39",
+    "languageCode": "de",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in German",
+    "cefrLevel": "B1",
+    "explanation": "In German, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in German",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-40",
+    "languageCode": "de",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in German",
+    "cefrLevel": "B1",
+    "explanation": "In German, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in German",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-41",
+    "languageCode": "de",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in German",
+    "cefrLevel": "B2",
+    "explanation": "In German, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in German",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-42",
+    "languageCode": "de",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in German",
+    "cefrLevel": "B2",
+    "explanation": "In German, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in German",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-43",
+    "languageCode": "de",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in German",
+    "cefrLevel": "C1",
+    "explanation": "In German, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in German",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-de-44",
+    "languageCode": "de",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in German",
+    "cefrLevel": "C2",
+    "explanation": "In German, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in German.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in German",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal German."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in German.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-45",
+    "languageCode": "it",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Italian",
+    "cefrLevel": "A1",
+    "explanation": "In Italian, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Italian",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-46",
+    "languageCode": "it",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Italian",
+    "cefrLevel": "A1",
+    "explanation": "In Italian, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Italian",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-47",
+    "languageCode": "it",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Italian",
+    "cefrLevel": "A1",
+    "explanation": "In Italian, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Italian",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-48",
+    "languageCode": "it",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Italian",
+    "cefrLevel": "A2",
+    "explanation": "In Italian, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Italian",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-49",
+    "languageCode": "it",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Italian",
+    "cefrLevel": "A2",
+    "explanation": "In Italian, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Italian",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-50",
+    "languageCode": "it",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Italian",
+    "cefrLevel": "B1",
+    "explanation": "In Italian, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Italian",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-51",
+    "languageCode": "it",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Italian",
+    "cefrLevel": "B1",
+    "explanation": "In Italian, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Italian",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-52",
+    "languageCode": "it",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Italian",
+    "cefrLevel": "B2",
+    "explanation": "In Italian, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Italian",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-53",
+    "languageCode": "it",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Italian",
+    "cefrLevel": "B2",
+    "explanation": "In Italian, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Italian",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-54",
+    "languageCode": "it",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Italian",
+    "cefrLevel": "C1",
+    "explanation": "In Italian, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Italian",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-it-55",
+    "languageCode": "it",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Italian",
+    "cefrLevel": "C2",
+    "explanation": "In Italian, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Italian.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Italian",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Italian."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Italian.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-56",
+    "languageCode": "pt",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Portuguese",
+    "cefrLevel": "A1",
+    "explanation": "In Portuguese, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Portuguese",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-57",
+    "languageCode": "pt",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Portuguese",
+    "cefrLevel": "A1",
+    "explanation": "In Portuguese, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Portuguese",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-58",
+    "languageCode": "pt",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Portuguese",
+    "cefrLevel": "A1",
+    "explanation": "In Portuguese, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Portuguese",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-59",
+    "languageCode": "pt",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Portuguese",
+    "cefrLevel": "A2",
+    "explanation": "In Portuguese, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Portuguese",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-60",
+    "languageCode": "pt",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Portuguese",
+    "cefrLevel": "A2",
+    "explanation": "In Portuguese, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Portuguese",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-61",
+    "languageCode": "pt",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Portuguese",
+    "cefrLevel": "B1",
+    "explanation": "In Portuguese, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Portuguese",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-62",
+    "languageCode": "pt",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Portuguese",
+    "cefrLevel": "B1",
+    "explanation": "In Portuguese, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Portuguese",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-63",
+    "languageCode": "pt",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Portuguese",
+    "cefrLevel": "B2",
+    "explanation": "In Portuguese, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Portuguese",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-64",
+    "languageCode": "pt",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Portuguese",
+    "cefrLevel": "B2",
+    "explanation": "In Portuguese, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Portuguese",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-65",
+    "languageCode": "pt",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Portuguese",
+    "cefrLevel": "C1",
+    "explanation": "In Portuguese, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Portuguese",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-pt-66",
+    "languageCode": "pt",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Portuguese",
+    "cefrLevel": "C2",
+    "explanation": "In Portuguese, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Portuguese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Portuguese",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Portuguese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Portuguese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-67",
+    "languageCode": "hi",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Hindi",
+    "cefrLevel": "A1",
+    "explanation": "In Hindi, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Hindi",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-68",
+    "languageCode": "hi",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Hindi",
+    "cefrLevel": "A1",
+    "explanation": "In Hindi, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Hindi",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-69",
+    "languageCode": "hi",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Hindi",
+    "cefrLevel": "A1",
+    "explanation": "In Hindi, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Hindi",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-70",
+    "languageCode": "hi",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Hindi",
+    "cefrLevel": "A2",
+    "explanation": "In Hindi, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Hindi",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-71",
+    "languageCode": "hi",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Hindi",
+    "cefrLevel": "A2",
+    "explanation": "In Hindi, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Hindi",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-72",
+    "languageCode": "hi",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Hindi",
+    "cefrLevel": "B1",
+    "explanation": "In Hindi, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Hindi",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-73",
+    "languageCode": "hi",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Hindi",
+    "cefrLevel": "B1",
+    "explanation": "In Hindi, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Hindi",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-74",
+    "languageCode": "hi",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Hindi",
+    "cefrLevel": "B2",
+    "explanation": "In Hindi, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Hindi",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-75",
+    "languageCode": "hi",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Hindi",
+    "cefrLevel": "B2",
+    "explanation": "In Hindi, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Hindi",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-76",
+    "languageCode": "hi",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Hindi",
+    "cefrLevel": "C1",
+    "explanation": "In Hindi, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Hindi",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-hi-77",
+    "languageCode": "hi",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Hindi",
+    "cefrLevel": "C2",
+    "explanation": "In Hindi, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Hindi.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Hindi",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Hindi."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Hindi.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-78",
+    "languageCode": "te",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Telugu",
+    "cefrLevel": "A1",
+    "explanation": "In Telugu, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Telugu",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-79",
+    "languageCode": "te",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Telugu",
+    "cefrLevel": "A1",
+    "explanation": "In Telugu, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Telugu",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-80",
+    "languageCode": "te",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Telugu",
+    "cefrLevel": "A1",
+    "explanation": "In Telugu, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Telugu",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-81",
+    "languageCode": "te",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Telugu",
+    "cefrLevel": "A2",
+    "explanation": "In Telugu, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Telugu",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-82",
+    "languageCode": "te",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Telugu",
+    "cefrLevel": "A2",
+    "explanation": "In Telugu, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Telugu",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-83",
+    "languageCode": "te",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Telugu",
+    "cefrLevel": "B1",
+    "explanation": "In Telugu, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Telugu",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-84",
+    "languageCode": "te",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Telugu",
+    "cefrLevel": "B1",
+    "explanation": "In Telugu, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Telugu",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-85",
+    "languageCode": "te",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Telugu",
+    "cefrLevel": "B2",
+    "explanation": "In Telugu, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Telugu",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-86",
+    "languageCode": "te",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Telugu",
+    "cefrLevel": "B2",
+    "explanation": "In Telugu, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Telugu",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-87",
+    "languageCode": "te",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Telugu",
+    "cefrLevel": "C1",
+    "explanation": "In Telugu, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Telugu",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-te-88",
+    "languageCode": "te",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Telugu",
+    "cefrLevel": "C2",
+    "explanation": "In Telugu, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Telugu.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Telugu",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Telugu."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Telugu.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-89",
+    "languageCode": "kn",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Kannada",
+    "cefrLevel": "A1",
+    "explanation": "In Kannada, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Kannada",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-90",
+    "languageCode": "kn",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Kannada",
+    "cefrLevel": "A1",
+    "explanation": "In Kannada, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Kannada",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-91",
+    "languageCode": "kn",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Kannada",
+    "cefrLevel": "A1",
+    "explanation": "In Kannada, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Kannada",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-92",
+    "languageCode": "kn",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Kannada",
+    "cefrLevel": "A2",
+    "explanation": "In Kannada, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Kannada",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-93",
+    "languageCode": "kn",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Kannada",
+    "cefrLevel": "A2",
+    "explanation": "In Kannada, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Kannada",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-94",
+    "languageCode": "kn",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Kannada",
+    "cefrLevel": "B1",
+    "explanation": "In Kannada, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Kannada",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-95",
+    "languageCode": "kn",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Kannada",
+    "cefrLevel": "B1",
+    "explanation": "In Kannada, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Kannada",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-96",
+    "languageCode": "kn",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Kannada",
+    "cefrLevel": "B2",
+    "explanation": "In Kannada, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Kannada",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-97",
+    "languageCode": "kn",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Kannada",
+    "cefrLevel": "B2",
+    "explanation": "In Kannada, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Kannada",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-98",
+    "languageCode": "kn",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Kannada",
+    "cefrLevel": "C1",
+    "explanation": "In Kannada, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Kannada",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-kn-99",
+    "languageCode": "kn",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Kannada",
+    "cefrLevel": "C2",
+    "explanation": "In Kannada, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Kannada.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Kannada",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Kannada."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Kannada.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-100",
+    "languageCode": "ja",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Japanese",
+    "cefrLevel": "A1",
+    "explanation": "In Japanese, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Japanese",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-101",
+    "languageCode": "ja",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Japanese",
+    "cefrLevel": "A1",
+    "explanation": "In Japanese, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Japanese",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-102",
+    "languageCode": "ja",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Japanese",
+    "cefrLevel": "A1",
+    "explanation": "In Japanese, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Japanese",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-103",
+    "languageCode": "ja",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Japanese",
+    "cefrLevel": "A2",
+    "explanation": "In Japanese, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Japanese",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-104",
+    "languageCode": "ja",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Japanese",
+    "cefrLevel": "A2",
+    "explanation": "In Japanese, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Japanese",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-105",
+    "languageCode": "ja",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Japanese",
+    "cefrLevel": "B1",
+    "explanation": "In Japanese, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Japanese",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-106",
+    "languageCode": "ja",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Japanese",
+    "cefrLevel": "B1",
+    "explanation": "In Japanese, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Japanese",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-107",
+    "languageCode": "ja",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Japanese",
+    "cefrLevel": "B2",
+    "explanation": "In Japanese, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Japanese",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-108",
+    "languageCode": "ja",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Japanese",
+    "cefrLevel": "B2",
+    "explanation": "In Japanese, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Japanese",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-109",
+    "languageCode": "ja",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Japanese",
+    "cefrLevel": "C1",
+    "explanation": "In Japanese, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Japanese",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ja-110",
+    "languageCode": "ja",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Japanese",
+    "cefrLevel": "C2",
+    "explanation": "In Japanese, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Japanese.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Japanese",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Japanese."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Japanese.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-111",
+    "languageCode": "ko",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Korean",
+    "cefrLevel": "A1",
+    "explanation": "In Korean, articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Korean",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-112",
+    "languageCode": "ko",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Korean",
+    "cefrLevel": "A1",
+    "explanation": "In Korean, pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Korean",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-113",
+    "languageCode": "ko",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Korean",
+    "cefrLevel": "A1",
+    "explanation": "In Korean, present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Korean",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-114",
+    "languageCode": "ko",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Korean",
+    "cefrLevel": "A2",
+    "explanation": "In Korean, past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Korean",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-115",
+    "languageCode": "ko",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Korean",
+    "cefrLevel": "A2",
+    "explanation": "In Korean, future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Korean",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-116",
+    "languageCode": "ko",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Korean",
+    "cefrLevel": "B1",
+    "explanation": "In Korean, perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Korean",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-117",
+    "languageCode": "ko",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Korean",
+    "cefrLevel": "B1",
+    "explanation": "In Korean, continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Korean",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-118",
+    "languageCode": "ko",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Korean",
+    "cefrLevel": "B2",
+    "explanation": "In Korean, passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Korean",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-119",
+    "languageCode": "ko",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Korean",
+    "cefrLevel": "B2",
+    "explanation": "In Korean, conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Korean",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-120",
+    "languageCode": "ko",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Korean",
+    "cefrLevel": "C1",
+    "explanation": "In Korean, complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Korean",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-ko-121",
+    "languageCode": "ko",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Korean",
+    "cefrLevel": "C2",
+    "explanation": "In Korean, subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Korean.",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Korean",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Korean."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Korean.",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-122",
+    "languageCode": "zh",
+    "topic": "Articles",
+    "title": "Definite and Indefinite Articles in Chinese (Mandarin)",
+    "cefrLevel": "A1",
+    "explanation": "In Chinese (Mandarin), articles follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Articles in Chinese (Mandarin)",
+        "translation": "Model translation for Articles"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Articles form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-123",
+    "languageCode": "zh",
+    "topic": "Pronouns",
+    "title": "Personal and Possessive Pronouns in Chinese (Mandarin)",
+    "cefrLevel": "A1",
+    "explanation": "In Chinese (Mandarin), pronouns follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Pronouns in Chinese (Mandarin)",
+        "translation": "Model translation for Pronouns"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Pronouns form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-124",
+    "languageCode": "zh",
+    "topic": "Present Tense",
+    "title": "Simple Present & Daily Routines in Chinese (Mandarin)",
+    "cefrLevel": "A1",
+    "explanation": "In Chinese (Mandarin), present tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Present Tense in Chinese (Mandarin)",
+        "translation": "Model translation for Present Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Present Tense form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-125",
+    "languageCode": "zh",
+    "topic": "Past Tense",
+    "title": "Simple Past & Historical Events in Chinese (Mandarin)",
+    "cefrLevel": "A2",
+    "explanation": "In Chinese (Mandarin), past tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Past Tense in Chinese (Mandarin)",
+        "translation": "Model translation for Past Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Past Tense form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-126",
+    "languageCode": "zh",
+    "topic": "Future Tense",
+    "title": "Expressing Future Intentions in Chinese (Mandarin)",
+    "cefrLevel": "A2",
+    "explanation": "In Chinese (Mandarin), future tense follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Future Tense in Chinese (Mandarin)",
+        "translation": "Model translation for Future Tense"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Future Tense form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "easy",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-127",
+    "languageCode": "zh",
+    "topic": "Perfect Tenses",
+    "title": "Present Perfect & Life Experiences in Chinese (Mandarin)",
+    "cefrLevel": "B1",
+    "explanation": "In Chinese (Mandarin), perfect tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Perfect Tenses in Chinese (Mandarin)",
+        "translation": "Model translation for Perfect Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Perfect Tenses form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-128",
+    "languageCode": "zh",
+    "topic": "Continuous Tenses",
+    "title": "Progressive Actions & Ongoing Events in Chinese (Mandarin)",
+    "cefrLevel": "B1",
+    "explanation": "In Chinese (Mandarin), continuous tenses follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Continuous Tenses in Chinese (Mandarin)",
+        "translation": "Model translation for Continuous Tenses"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Continuous Tenses form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-129",
+    "languageCode": "zh",
+    "topic": "Passive Voice",
+    "title": "Active vs Passive Voice Construction in Chinese (Mandarin)",
+    "cefrLevel": "B2",
+    "explanation": "In Chinese (Mandarin), passive voice follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Passive Voice in Chinese (Mandarin)",
+        "translation": "Model translation for Passive Voice"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Passive Voice form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-130",
+    "languageCode": "zh",
+    "topic": "Conditional Sentences",
+    "title": "Real & Unreal Conditionals in Chinese (Mandarin)",
+    "cefrLevel": "B2",
+    "explanation": "In Chinese (Mandarin), conditional sentences follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Conditional Sentences in Chinese (Mandarin)",
+        "translation": "Model translation for Conditional Sentences"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Conditional Sentences form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "medium",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-131",
+    "languageCode": "zh",
+    "topic": "Complex Sentence Structure",
+    "title": "Subordinate Clauses & Connectors in Chinese (Mandarin)",
+    "cefrLevel": "C1",
+    "explanation": "In Chinese (Mandarin), complex sentence structure follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Complex Sentence Structure in Chinese (Mandarin)",
+        "translation": "Model translation for Complex Sentence Structure"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Complex Sentence Structure form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  },
+  {
+    "id": "grammar-zh-132",
+    "languageCode": "zh",
+    "topic": "Subjunctive & Advanced Syntax",
+    "title": "Hypothetical Mood & Stylistic Inversion in Chinese (Mandarin)",
+    "cefrLevel": "C2",
+    "explanation": "In Chinese (Mandarin), subjunctive & advanced syntax follow specific structural rules. Understanding these rules enables natural sentence formation.",
+    "rules": [
+      "Rule 1: Align subject and verb agreements correctly in Chinese (Mandarin).",
+      "Rule 2: Ensure correct word order for main and subordinate clauses."
+    ],
+    "examples": [
+      {
+        "sentence": "Example sentence using Subjunctive & Advanced Syntax in Chinese (Mandarin)",
+        "translation": "Model translation for Subjunctive & Advanced Syntax"
+      }
+    ],
+    "exceptions": [
+      "Note regional spoken shortcuts in everyday informal Chinese (Mandarin)."
+    ],
+    "exercises": [
+      {
+        "question": "Identify the correct Subjunctive & Advanced Syntax form in Chinese (Mandarin).",
+        "options": [
+          "Option A",
+          "Option B",
+          "Option C"
+        ],
+        "answer": "Option A"
+      }
+    ],
+    "difficulty": "hard",
+    "xp": 25
+  }
+]

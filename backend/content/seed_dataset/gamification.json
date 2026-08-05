@@ -1,0 +1,791 @@
+{
+  "xpLevels": [
+    {
+      "level": 1,
+      "minXP": 0,
+      "maxXP": 99,
+      "title": "Novice Learner",
+      "badgeIcon": "badge_level_1.png"
+    },
+    {
+      "level": 2,
+      "minXP": 100,
+      "maxXP": 199,
+      "title": "Novice Learner",
+      "badgeIcon": "badge_level_2.png"
+    },
+    {
+      "level": 3,
+      "minXP": 200,
+      "maxXP": 299,
+      "title": "Novice Learner",
+      "badgeIcon": "badge_level_3.png"
+    },
+    {
+      "level": 4,
+      "minXP": 300,
+      "maxXP": 399,
+      "title": "Novice Learner",
+      "badgeIcon": "badge_level_4.png"
+    },
+    {
+      "level": 5,
+      "minXP": 400,
+      "maxXP": 499,
+      "title": "Novice Learner",
+      "badgeIcon": "badge_level_5.png"
+    },
+    {
+      "level": 6,
+      "minXP": 500,
+      "maxXP": 599,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_6.png"
+    },
+    {
+      "level": 7,
+      "minXP": 600,
+      "maxXP": 699,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_7.png"
+    },
+    {
+      "level": 8,
+      "minXP": 700,
+      "maxXP": 799,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_8.png"
+    },
+    {
+      "level": 9,
+      "minXP": 800,
+      "maxXP": 899,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_9.png"
+    },
+    {
+      "level": 10,
+      "minXP": 900,
+      "maxXP": 999,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_10.png"
+    },
+    {
+      "level": 11,
+      "minXP": 1000,
+      "maxXP": 1099,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_11.png"
+    },
+    {
+      "level": 12,
+      "minXP": 1100,
+      "maxXP": 1199,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_12.png"
+    },
+    {
+      "level": 13,
+      "minXP": 1200,
+      "maxXP": 1299,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_13.png"
+    },
+    {
+      "level": 14,
+      "minXP": 1300,
+      "maxXP": 1399,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_14.png"
+    },
+    {
+      "level": 15,
+      "minXP": 1400,
+      "maxXP": 1499,
+      "title": "Explorer",
+      "badgeIcon": "badge_level_15.png"
+    },
+    {
+      "level": 16,
+      "minXP": 1500,
+      "maxXP": 1599,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_16.png"
+    },
+    {
+      "level": 17,
+      "minXP": 1600,
+      "maxXP": 1699,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_17.png"
+    },
+    {
+      "level": 18,
+      "minXP": 1700,
+      "maxXP": 1799,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_18.png"
+    },
+    {
+      "level": 19,
+      "minXP": 1800,
+      "maxXP": 1899,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_19.png"
+    },
+    {
+      "level": 20,
+      "minXP": 1900,
+      "maxXP": 1999,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_20.png"
+    },
+    {
+      "level": 21,
+      "minXP": 2000,
+      "maxXP": 2099,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_21.png"
+    },
+    {
+      "level": 22,
+      "minXP": 2100,
+      "maxXP": 2199,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_22.png"
+    },
+    {
+      "level": 23,
+      "minXP": 2200,
+      "maxXP": 2299,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_23.png"
+    },
+    {
+      "level": 24,
+      "minXP": 2300,
+      "maxXP": 2399,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_24.png"
+    },
+    {
+      "level": 25,
+      "minXP": 2400,
+      "maxXP": 2499,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_25.png"
+    },
+    {
+      "level": 26,
+      "minXP": 2500,
+      "maxXP": 2599,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_26.png"
+    },
+    {
+      "level": 27,
+      "minXP": 2600,
+      "maxXP": 2699,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_27.png"
+    },
+    {
+      "level": 28,
+      "minXP": 2700,
+      "maxXP": 2799,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_28.png"
+    },
+    {
+      "level": 29,
+      "minXP": 2800,
+      "maxXP": 2899,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_29.png"
+    },
+    {
+      "level": 30,
+      "minXP": 2900,
+      "maxXP": 2999,
+      "title": "Polyglot Apprentice",
+      "badgeIcon": "badge_level_30.png"
+    },
+    {
+      "level": 31,
+      "minXP": 3000,
+      "maxXP": 3099,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_31.png"
+    },
+    {
+      "level": 32,
+      "minXP": 3100,
+      "maxXP": 3199,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_32.png"
+    },
+    {
+      "level": 33,
+      "minXP": 3200,
+      "maxXP": 3299,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_33.png"
+    },
+    {
+      "level": 34,
+      "minXP": 3300,
+      "maxXP": 3399,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_34.png"
+    },
+    {
+      "level": 35,
+      "minXP": 3400,
+      "maxXP": 3499,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_35.png"
+    },
+    {
+      "level": 36,
+      "minXP": 3500,
+      "maxXP": 3599,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_36.png"
+    },
+    {
+      "level": 37,
+      "minXP": 3600,
+      "maxXP": 3699,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_37.png"
+    },
+    {
+      "level": 38,
+      "minXP": 3700,
+      "maxXP": 3799,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_38.png"
+    },
+    {
+      "level": 39,
+      "minXP": 3800,
+      "maxXP": 3899,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_39.png"
+    },
+    {
+      "level": 40,
+      "minXP": 3900,
+      "maxXP": 3999,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_40.png"
+    },
+    {
+      "level": 41,
+      "minXP": 4000,
+      "maxXP": 4099,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_41.png"
+    },
+    {
+      "level": 42,
+      "minXP": 4100,
+      "maxXP": 4199,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_42.png"
+    },
+    {
+      "level": 43,
+      "minXP": 4200,
+      "maxXP": 4299,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_43.png"
+    },
+    {
+      "level": 44,
+      "minXP": 4300,
+      "maxXP": 4399,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_44.png"
+    },
+    {
+      "level": 45,
+      "minXP": 4400,
+      "maxXP": 4499,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_45.png"
+    },
+    {
+      "level": 46,
+      "minXP": 4500,
+      "maxXP": 4599,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_46.png"
+    },
+    {
+      "level": 47,
+      "minXP": 4600,
+      "maxXP": 4699,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_47.png"
+    },
+    {
+      "level": 48,
+      "minXP": 4700,
+      "maxXP": 4799,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_48.png"
+    },
+    {
+      "level": 49,
+      "minXP": 4800,
+      "maxXP": 4899,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_49.png"
+    },
+    {
+      "level": 50,
+      "minXP": 4900,
+      "maxXP": 4999,
+      "title": "Language Master",
+      "badgeIcon": "badge_level_50.png"
+    },
+    {
+      "level": 51,
+      "minXP": 5000,
+      "maxXP": 5099,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_51.png"
+    },
+    {
+      "level": 52,
+      "minXP": 5100,
+      "maxXP": 5199,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_52.png"
+    },
+    {
+      "level": 53,
+      "minXP": 5200,
+      "maxXP": 5299,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_53.png"
+    },
+    {
+      "level": 54,
+      "minXP": 5300,
+      "maxXP": 5399,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_54.png"
+    },
+    {
+      "level": 55,
+      "minXP": 5400,
+      "maxXP": 5499,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_55.png"
+    },
+    {
+      "level": 56,
+      "minXP": 5500,
+      "maxXP": 5599,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_56.png"
+    },
+    {
+      "level": 57,
+      "minXP": 5600,
+      "maxXP": 5699,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_57.png"
+    },
+    {
+      "level": 58,
+      "minXP": 5700,
+      "maxXP": 5799,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_58.png"
+    },
+    {
+      "level": 59,
+      "minXP": 5800,
+      "maxXP": 5899,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_59.png"
+    },
+    {
+      "level": 60,
+      "minXP": 5900,
+      "maxXP": 5999,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_60.png"
+    },
+    {
+      "level": 61,
+      "minXP": 6000,
+      "maxXP": 6099,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_61.png"
+    },
+    {
+      "level": 62,
+      "minXP": 6100,
+      "maxXP": 6199,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_62.png"
+    },
+    {
+      "level": 63,
+      "minXP": 6200,
+      "maxXP": 6299,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_63.png"
+    },
+    {
+      "level": 64,
+      "minXP": 6300,
+      "maxXP": 6399,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_64.png"
+    },
+    {
+      "level": 65,
+      "minXP": 6400,
+      "maxXP": 6499,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_65.png"
+    },
+    {
+      "level": 66,
+      "minXP": 6500,
+      "maxXP": 6599,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_66.png"
+    },
+    {
+      "level": 67,
+      "minXP": 6600,
+      "maxXP": 6699,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_67.png"
+    },
+    {
+      "level": 68,
+      "minXP": 6700,
+      "maxXP": 6799,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_68.png"
+    },
+    {
+      "level": 69,
+      "minXP": 6800,
+      "maxXP": 6899,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_69.png"
+    },
+    {
+      "level": 70,
+      "minXP": 6900,
+      "maxXP": 6999,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_70.png"
+    },
+    {
+      "level": 71,
+      "minXP": 7000,
+      "maxXP": 7099,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_71.png"
+    },
+    {
+      "level": 72,
+      "minXP": 7100,
+      "maxXP": 7199,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_72.png"
+    },
+    {
+      "level": 73,
+      "minXP": 7200,
+      "maxXP": 7299,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_73.png"
+    },
+    {
+      "level": 74,
+      "minXP": 7300,
+      "maxXP": 7399,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_74.png"
+    },
+    {
+      "level": 75,
+      "minXP": 7400,
+      "maxXP": 7499,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_75.png"
+    },
+    {
+      "level": 76,
+      "minXP": 7500,
+      "maxXP": 7599,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_76.png"
+    },
+    {
+      "level": 77,
+      "minXP": 7600,
+      "maxXP": 7699,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_77.png"
+    },
+    {
+      "level": 78,
+      "minXP": 7700,
+      "maxXP": 7799,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_78.png"
+    },
+    {
+      "level": 79,
+      "minXP": 7800,
+      "maxXP": 7899,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_79.png"
+    },
+    {
+      "level": 80,
+      "minXP": 7900,
+      "maxXP": 7999,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_80.png"
+    },
+    {
+      "level": 81,
+      "minXP": 8000,
+      "maxXP": 8099,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_81.png"
+    },
+    {
+      "level": 82,
+      "minXP": 8100,
+      "maxXP": 8199,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_82.png"
+    },
+    {
+      "level": 83,
+      "minXP": 8200,
+      "maxXP": 8299,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_83.png"
+    },
+    {
+      "level": 84,
+      "minXP": 8300,
+      "maxXP": 8399,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_84.png"
+    },
+    {
+      "level": 85,
+      "minXP": 8400,
+      "maxXP": 8499,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_85.png"
+    },
+    {
+      "level": 86,
+      "minXP": 8500,
+      "maxXP": 8599,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_86.png"
+    },
+    {
+      "level": 87,
+      "minXP": 8600,
+      "maxXP": 8699,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_87.png"
+    },
+    {
+      "level": 88,
+      "minXP": 8700,
+      "maxXP": 8799,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_88.png"
+    },
+    {
+      "level": 89,
+      "minXP": 8800,
+      "maxXP": 8899,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_89.png"
+    },
+    {
+      "level": 90,
+      "minXP": 8900,
+      "maxXP": 8999,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_90.png"
+    },
+    {
+      "level": 91,
+      "minXP": 9000,
+      "maxXP": 9099,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_91.png"
+    },
+    {
+      "level": 92,
+      "minXP": 9100,
+      "maxXP": 9199,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_92.png"
+    },
+    {
+      "level": 93,
+      "minXP": 9200,
+      "maxXP": 9299,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_93.png"
+    },
+    {
+      "level": 94,
+      "minXP": 9300,
+      "maxXP": 9399,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_94.png"
+    },
+    {
+      "level": 95,
+      "minXP": 9400,
+      "maxXP": 9499,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_95.png"
+    },
+    {
+      "level": 96,
+      "minXP": 9500,
+      "maxXP": 9599,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_96.png"
+    },
+    {
+      "level": 97,
+      "minXP": 9600,
+      "maxXP": 9699,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_97.png"
+    },
+    {
+      "level": 98,
+      "minXP": 9700,
+      "maxXP": 9799,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_98.png"
+    },
+    {
+      "level": 99,
+      "minXP": 9800,
+      "maxXP": 9899,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_99.png"
+    },
+    {
+      "level": 100,
+      "minXP": 9900,
+      "maxXP": 9999,
+      "title": "Grandmaster Linguist",
+      "badgeIcon": "badge_level_100.png"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "First Words",
+      "description": "Complete your first vocabulary flashcard deck.",
+      "xpReward": 50,
+      "icon": "star"
+    },
+    {
+      "id": "ach-2",
+      "title": "Streak Warrior",
+      "description": "Maintain a 7-day learning streak.",
+      "xpReward": 100,
+      "icon": "flame"
+    },
+    {
+      "id": "ach-3",
+      "title": "AR Visionary",
+      "description": "Detect 25 real-world objects using AR mode.",
+      "xpReward": 200,
+      "icon": "camera"
+    },
+    {
+      "id": "ach-4",
+      "title": "Conversation Champion",
+      "description": "Complete 50 AI tutor conversations.",
+      "xpReward": 250,
+      "icon": "message"
+    },
+    {
+      "id": "ach-5",
+      "title": "Master Polyglot",
+      "description": "Earn 10,000 total XP across target languages.",
+      "xpReward": 500,
+      "icon": "trophy"
+    }
+  ],
+  "challenges": {
+    "daily": [
+      {
+        "id": "daily-1",
+        "title": "Learn 10 New Words",
+        "description": "Complete 10 vocabulary cards today.",
+        "xpReward": 50
+      },
+      {
+        "id": "daily-2",
+        "title": "Practice Speaking",
+        "description": "Complete 1 speaking evaluation.",
+        "xpReward": 40
+      }
+    ],
+    "weekly": [
+      {
+        "id": "weekly-1",
+        "title": "Master 50 Words",
+        "description": "Earn 500 XP this week.",
+        "xpReward": 300
+      }
+    ],
+    "monthly": [
+      {
+        "id": "monthly-1",
+        "title": "30-Day Streak",
+        "description": "Log in and learn every day this month.",
+        "xpReward": 1000
+      }
+    ]
+  },
+  "titles": [
+    {
+      "level": 1,
+      "title": "Beginner Explorer"
+    },
+    {
+      "level": 10,
+      "title": "Fluent Scholar"
+    },
+    {
+      "level": 25,
+      "title": "Polyglot Virtuoso"
+    },
+    {
+      "level": 50,
+      "title": "Linguistic Mastermind"
+    }
+  ]
+}

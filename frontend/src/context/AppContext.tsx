@@ -2,6 +2,7 @@ import React, { createContext, useContext, useState, useEffect, ReactNode } from
 import { User, AppSettings, DailyChallenge, ChatMessage } from '../types';
 import { dailyChallenge, botResponses } from '../data/mockData';
 import { apiUrl } from '../lib/api';
+import { Language, supportedLanguages } from '../learning/vocabularyData';
 
 interface AppContextType {
   // User state
@@ -16,6 +17,8 @@ interface AppContextType {
   // Settings
   settings: AppSettings;
   updateSettings: (settings: Partial<AppSettings>) => void;
+  preferredLanguage: Language;
+  setPreferredLanguage: (language: Language) => void;
   
   // XP and Level
   addXP: (amount: number) => Promise<void>;
@@ -44,17 +47,45 @@ const defaultSettings: AppSettings = {
   hapticFeedback: true
 };
 
+const isLanguage = (value: string): value is Language =>
+  supportedLanguages.includes(value as Language);
+
+export const normalizePreferredLanguage = (value?: string | null): Language => {
+  const normalized = String(value || '').trim().toLowerCase();
+  if (isLanguage(normalized)) return normalized;
+
+  const mapFromCodes: Record<string, Language> = {
+    kn: 'kannada',
+    kannada: 'kannada',
+    te: 'telugu',
+    telugu: 'telugu',
+    ml: 'malayalam',
+    malayalam: 'malayalam',
+    hi: 'hindi',
+    hindi: 'hindi',
+    es: 'spanish',
+    spanish: 'spanish',
+    de: 'german',
+    german: 'german',
+    fr: 'french',
+    french: 'french'
+  };
+
+  return mapFromCodes[normalized] || 'spanish';
+};
+
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
 export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
   const [user, setUserState] = useState<User | null>(null);
   const [hasCompletedOnboarding, setHasCompletedOnboarding] = useState<boolean>(false);
   const [settings, setSettings] = useState<AppSettings>(defaultSettings);
+  const [preferredLanguage, setPreferredLanguageState] = useState<Language>('spanish');
   const [currentChallenge, setCurrentChallenge] = useState<DailyChallenge>(dailyChallenge);
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: '1',
-      content: '¡Hola! Welcome to SpeakAR. I\'m your AI conversation partner. Let\'s practice Spanish together!',
+      content: '¡Hola! Welcome to SpeakAR. I\'m your AI conversation partner. Let\'s practice together!',
       sender: 'bot',
       timestamp: new Date()
     }
@@ -72,9 +103,13 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
       
       // Check localStorage for settings
       const savedSettings = localStorage.getItem('appSettings');
-      const hasSavedSettings = Boolean(savedSettings);
       if (savedSettings) {
         setSettings(JSON.parse(savedSettings));
+      }
+
+      const savedPreferredLanguage = localStorage.getItem('preferredLanguage');
+      if (savedPreferredLanguage) {
+        setPreferredLanguageState(normalizePreferredLanguage(savedPreferredLanguage));
       }
       
       const token = localStorage.getItem('token');
@@ -82,7 +117,13 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
 
       if (token) {
         if (savedUser) {
-          setUserState(JSON.parse(savedUser));
+          const parsedUser = JSON.parse(savedUser);
+          setUserState(parsedUser);
+          if (parsedUser?.learningLanguage) {
+            const normalized = normalizePreferredLanguage(parsedUser.learningLanguage);
+            setPreferredLanguageState(normalized);
+            localStorage.setItem('preferredLanguage', normalized);
+          }
         }
 
         try {
@@ -99,10 +140,11 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
           const data = await response.json();
           setUserState(data.user);
           localStorage.setItem('user', JSON.stringify(data.user));
-          if (!hasSavedSettings && data.user?.learningLanguage) {
-            const nextSettings = { ...defaultSettings, language: data.user.learningLanguage };
-            setSettings(nextSettings);
-            localStorage.setItem('appSettings', JSON.stringify(nextSettings));
+          if (data.user?.learningLanguage) {
+            const normalized = normalizePreferredLanguage(data.user.learningLanguage);
+            setPreferredLanguageState(normalized);
+            localStorage.setItem('preferredLanguage', normalized);
+            setSettings(prev => ({ ...prev, language: data.user.learningLanguage }));
           }
         } catch {
           localStorage.removeItem('token');
@@ -129,10 +171,20 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     }
   }, [settings.darkMode]);
 
-  const setUser = (user: User | null) => {
-    setUserState(user);
-    if (user) {
-      localStorage.setItem('user', JSON.stringify(user));
+  const setUser = (newUser: User | null) => {
+    setUserState(newUser);
+    if (newUser) {
+      localStorage.setItem('user', JSON.stringify(newUser));
+      if (newUser.learningLanguage) {
+        const normalized = normalizePreferredLanguage(newUser.learningLanguage);
+        setPreferredLanguageState(normalized);
+        localStorage.setItem('preferredLanguage', normalized);
+        setSettings(prev => {
+          const updated = { ...prev, language: newUser.learningLanguage };
+          localStorage.setItem('appSettings', JSON.stringify(updated));
+          return updated;
+        });
+      }
     } else {
       localStorage.removeItem('user');
     }
@@ -198,6 +250,17 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     const updated = { ...settings, ...newSettings };
     setSettings(updated);
     localStorage.setItem('appSettings', JSON.stringify(updated));
+    if (newSettings.language) {
+      const normalized = normalizePreferredLanguage(newSettings.language);
+      setPreferredLanguageState(normalized);
+      localStorage.setItem('preferredLanguage', normalized);
+    }
+  };
+
+  const setPreferredLanguage = (language: Language) => {
+    const normalized = normalizePreferredLanguage(language);
+    setPreferredLanguageState(normalized);
+    localStorage.setItem('preferredLanguage', normalized);
   };
 
   const completeChallenge = () => {
@@ -228,7 +291,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     setMessages([
       {
         id: '1',
-        content: '¡Hola! Welcome to SpeakAR. I\'m your AI conversation partner. Let\'s practice Spanish together!',
+        content: '¡Hola! Welcome to SpeakAR. I\'m your AI conversation partner. Let\'s practice together!',
         sender: 'bot',
         timestamp: new Date()
       }
@@ -246,6 +309,8 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     },
     settings,
     updateSettings,
+    preferredLanguage,
+    setPreferredLanguage,
     addXP,
     incrementStreak,
     dailyChallenge: currentChallenge,

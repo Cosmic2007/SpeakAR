@@ -1,0 +1,112 @@
+[
+  {
+    "id": "culture-1",
+    "country": "United Kingdom",
+    "languageCode": "en",
+    "festivals": "Bonfire Night & Boxing Day",
+    "greetingEtiquette": "Firm handshake with polite eye contact.",
+    "diningEtiquette": "Keep elbows off table; hold fork in left hand.",
+    "formalVsInformalRules": "Use polite indirect phrasing (e.g. 'Would you mind...?').",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-2",
+    "country": "Spain",
+    "languageCode": "es",
+    "festivals": "La Tomatina & San Fermín",
+    "greetingEtiquette": "Two kisses on cheeks ('dos besos') starting with right.",
+    "diningEtiquette": "Lunch is main meal at 2:00 PM; dinner around 9:30 PM.",
+    "formalVsInformalRules": "Distinguish between 'Tú' (informal) and 'Usted' (formal).",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-3",
+    "country": "France",
+    "languageCode": "fr",
+    "festivals": "Bastille Day & Fête de la Musique",
+    "greetingEtiquette": "La bise (cheek kisses) depending on region.",
+    "diningEtiquette": "Keep both hands visible above table; bread placed on tablecloth.",
+    "formalVsInformalRules": "Always start interactions with 'Bonjour Madame/Monsieur'.",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-4",
+    "country": "Germany",
+    "languageCode": "de",
+    "festivals": "Oktoberfest & Unity Day",
+    "greetingEtiquette": "Direct firm handshake with direct eye contact.",
+    "diningEtiquette": "Prost! Make eye contact when clinking glasses.",
+    "formalVsInformalRules": "Strict distinction between 'Du' (informal) and 'Sie' (formal).",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-5",
+    "country": "India (Hindi)",
+    "languageCode": "hi",
+    "festivals": "Diwali & Holi",
+    "greetingEtiquette": "Namaste with palms joined together at chest level.",
+    "diningEtiquette": "Eat with right hand; elders served first.",
+    "formalVsInformalRules": "Use 'Aap' for respect instead of informal 'Tum'.",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-6",
+    "country": "India (Telugu)",
+    "languageCode": "te",
+    "festivals": "Sankranti & Ugadi",
+    "greetingEtiquette": "Namaskaram with traditional respectful posture.",
+    "diningEtiquette": "Traditional meals served on fresh banana leaves.",
+    "formalVsInformalRules": "Use honorific suffixes ('garu') when addressing elders.",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-7",
+    "country": "India (Kannada)",
+    "languageCode": "kn",
+    "festivals": "Rajyotsava & Ugadi",
+    "greetingEtiquette": "Namaskara with warmth and politeness.",
+    "diningEtiquette": "Traditional feast ('Oota') served on banana leaf.",
+    "formalVsInformalRules": "Attach respect markers ('re') when speaking politely.",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-8",
+    "country": "Japan",
+    "languageCode": "ja",
+    "festivals": "Hanami & Tanabata",
+    "greetingEtiquette": "Bowing (Eirei) with depth proportional to respect.",
+    "diningEtiquette": "Say 'Itadakimasu' before meals; never stick chopsticks vertically.",
+    "formalVsInformalRules": "Keigo (polite, respectful, and humble registers).",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-9",
+    "country": "South Korea",
+    "languageCode": "ko",
+    "festivals": "Chuseok & Seollal",
+    "greetingEtiquette": "Bow while offering a two-handed handshake.",
+    "diningEtiquette": "Elders pick up chopsticks first before younger people eat.",
+    "formalVsInformalRules": "Honorific verb endings (Jondetmal vs Banmal).",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  },
+  {
+    "id": "culture-10",
+    "country": "China",
+    "languageCode": "zh",
+    "festivals": "Spring Festival (Chinese New Year)",
+    "greetingEtiquette": "Slight bow or handshake with slight head nod.",
+    "diningEtiquette": "Leave a tiny bit of food on plate to signify host's generosity.",
+    "formalVsInformalRules": "Use formal address ('Nín') to convey high respect.",
+    "culturalTaboos": "Respect local customs, religious symbols, and personal space.",
+    "bodyLanguageGestures": "Pay attention to hand gestures and eye contact norms."
+  }
+]

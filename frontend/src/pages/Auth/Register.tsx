@@ -186,8 +186,8 @@ const Register: React.FC = () => {
               <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
                 I want to learn
               </label>
-              <div className="grid grid-cols-4 gap-3">
-                {languages.slice(0, 4).map((lang) => (
+              <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
+                {languages.map((lang) => (
                   <button
                     key={lang.code}
                     type="button"

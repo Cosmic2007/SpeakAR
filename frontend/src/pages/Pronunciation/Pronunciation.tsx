@@ -1,25 +1,66 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useApp } from '../../context/AppContext';
+import {
+  LearningWord,
+  fetchCourses,
+  fetchUnitsForCourse,
+  fetchWordsForCourse,
+  pickCourseForUser
+} from '../../lib/learning';
 
-const practiceWords = [
-  { word: 'Hola', translation: 'Hello', pronunciation: 'OH-lah' },
-  { word: 'Gracias', translation: 'Thank you', pronunciation: 'GRAH-see-ahs' },
-  { word: 'Buenos días', translation: 'Good morning', pronunciation: 'BWEH-nohs DEE-ahs' },
-  { word: 'Por favor', translation: 'Please', pronunciation: 'por fah-VOR' },
-  { word: 'Entendido', translation: 'Understood', pronunciation: 'en-ten-DEE-doh' }
-];
+const fallbackPracticeByLanguage: Record<string, LearningWord[]> = {
+  kn: [
+    { id: 'kn-p-1', word: 'ನಮಸ್ಕಾರ', translation: 'Hello', pronunciation: 'namaskara', definition: '', example: '', difficulty: 'easy' },
+    { id: 'kn-p-2', word: 'ಧನ್ಯವಾದಗಳು', translation: 'Thank you', pronunciation: 'dhanyavadagalu', definition: '', example: '', difficulty: 'easy' }
+  ],
+  hi: [
+    { id: 'hi-p-1', word: 'नमस्ते', translation: 'Hello', pronunciation: 'namaste', definition: '', example: '', difficulty: 'easy' },
+    { id: 'hi-p-2', word: 'धन्यवाद', translation: 'Thank you', pronunciation: 'dhanyavaad', definition: '', example: '', difficulty: 'easy' }
+  ],
+  te: [
+    { id: 'te-p-1', word: 'నమస్కారం', translation: 'Hello', pronunciation: 'namaskaram', definition: '', example: '', difficulty: 'easy' },
+    { id: 'te-p-2', word: 'ధన్యవాదాలు', translation: 'Thank you', pronunciation: 'dhanyavadalu', definition: '', example: '', difficulty: 'easy' }
+  ]
+};
 
 const Pronunciation: React.FC = () => {
   const [isRecording, setIsRecording] = useState(false);
   const [currentWordIndex, setCurrentWordIndex] = useState(0);
   const [score, setScore] = useState<number | null>(null);
   const [feedback, setFeedback] = useState('');
-  const { addXP } = useApp();
+  const [practiceWords, setPracticeWords] = useState<LearningWord[]>([]);
+  const [loading, setLoading] = useState(true);
+  const { addXP, user } = useApp();
 
   const currentWord = practiceWords[currentWordIndex];
 
+  const learningCode = String(user?.learningLanguage || '').toLowerCase().trim();
+
   useEffect(() => {
+    const loadPracticeWords = async () => {
+      if (!user) return;
+      setLoading(true);
+      try {
+        const courses = await fetchCourses();
+        const course = pickCourseForUser(courses, user.nativeLanguage, user.learningLanguage);
+        if (!course) {
+          setPracticeWords(fallbackPracticeByLanguage[learningCode] || []);
+          return;
+        }
+        const units = await fetchUnitsForCourse(course._id);
+        const words = await fetchWordsForCourse(units);
+        setPracticeWords(words.length > 0 ? words.slice(0, 10) : (fallbackPracticeByLanguage[learningCode] || []));
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    loadPracticeWords();
+  }, [user, learningCode]);
+
+  useEffect(() => {
+    if (!currentWord) return;
     if (isRecording) {
       const timer = setTimeout(() => {
         setIsRecording(false);
@@ -42,7 +83,7 @@ const Pronunciation: React.FC = () => {
       }, 3000);
       return () => clearTimeout(timer);
     }
-  }, [isRecording, addXP]);
+  }, [isRecording, addXP, currentWord]);
 
   const handleRecord = () => {
     setScore(null);
@@ -51,6 +92,7 @@ const Pronunciation: React.FC = () => {
   };
 
   const handleNext = () => {
+    if (practiceWords.length === 0) return;
     setScore(null);
     setFeedback('');
     if (currentWordIndex < practiceWords.length - 1) {
@@ -73,6 +115,15 @@ const Pronunciation: React.FC = () => {
       </div>
 
       {/* Word Card */}
+      {loading && (
+        <div className="card p-6 text-gray-600 dark:text-gray-300">Loading pronunciation words...</div>
+      )}
+      {!loading && practiceWords.length === 0 && (
+        <div className="card p-6 text-gray-600 dark:text-gray-300">
+          No pronunciation words available for this language yet.
+        </div>
+      )}
+      {!loading && currentWord && (
       <div className="card p-8 text-center">
         <h2 className="text-4xl font-display font-bold text-gray-800 dark:text-white mb-2">
           {currentWord.word}
@@ -84,8 +135,10 @@ const Pronunciation: React.FC = () => {
           {currentWord.translation}
         </p>
       </div>
+      )}
 
       {/* Recording Circle */}
+      {!loading && currentWord && (
       <div className="flex flex-col items-center py-8">
         <motion.button
           whileHover={{ scale: 1.05 }}
@@ -111,6 +164,7 @@ const Pronunciation: React.FC = () => {
           {isRecording ? 'Listening...' : 'Tap to speak'}
         </p>
       </div>
+      )}
 
       {/* Score Display */}
       {score !== null && (
@@ -125,6 +179,7 @@ const Pronunciation: React.FC = () => {
       )}
 
       {/* Progress */}
+      {!loading && currentWord && (
       <div className="flex items-center justify-between">
         <button
           onClick={handleNext}
@@ -136,6 +191,7 @@ const Pronunciation: React.FC = () => {
           {currentWordIndex + 1} / {practiceWords.length}
         </div>
       </div>
+      )}
     </div>
   );
 };

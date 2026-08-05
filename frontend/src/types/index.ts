@@ -84,6 +84,24 @@ export interface ARWord {
   category: string;
 }
 
+export interface ARAnalysisLanguageBlock {
+  code: string;
+  label: string;
+  word: string;
+  pronunciation: string;
+  shortDescription: string;
+  example: string;
+}
+
+export interface ARAnalysisResult {
+  objectName: string;
+  category: string;
+  confidence: number;
+  description: string;
+  learningLanguage: ARAnalysisLanguageBlock;
+  nativeLanguage: ARAnalysisLanguageBlock;
+}
+
 // Pronunciation Types
 export interface PronunciationScore {
   accuracy: number;

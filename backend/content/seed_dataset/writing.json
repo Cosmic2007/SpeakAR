@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "writing-en-1",
+    "languageCode": "en",
+    "type": "Email",
+    "prompt": "Write a email in English regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-2",
+    "languageCode": "en",
+    "type": "Letter",
+    "prompt": "Write a letter in English regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-3",
+    "languageCode": "en",
+    "type": "Application",
+    "prompt": "Write a application in English regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-4",
+    "languageCode": "en",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in English regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-5",
+    "languageCode": "en",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in English regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-6",
+    "languageCode": "en",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in English regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-7",
+    "languageCode": "en",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in English regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-8",
+    "languageCode": "en",
+    "type": "Essay",
+    "prompt": "Write a essay in English regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-9",
+    "languageCode": "en",
+    "type": "Email",
+    "prompt": "Write a email in English regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-10",
+    "languageCode": "en",
+    "type": "Letter",
+    "prompt": "Write a letter in English regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-11",
+    "languageCode": "en",
+    "type": "Application",
+    "prompt": "Write a application in English regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-12",
+    "languageCode": "en",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in English regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-13",
+    "languageCode": "en",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in English regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-14",
+    "languageCode": "en",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in English regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-15",
+    "languageCode": "en",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in English regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-16",
+    "languageCode": "en",
+    "type": "Essay",
+    "prompt": "Write a essay in English regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-17",
+    "languageCode": "en",
+    "type": "Email",
+    "prompt": "Write a email in English regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-18",
+    "languageCode": "en",
+    "type": "Letter",
+    "prompt": "Write a letter in English regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-19",
+    "languageCode": "en",
+    "type": "Application",
+    "prompt": "Write a application in English regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-20",
+    "languageCode": "en",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in English regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-21",
+    "languageCode": "en",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in English regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-22",
+    "languageCode": "en",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in English regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-23",
+    "languageCode": "en",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in English regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-24",
+    "languageCode": "en",
+    "type": "Essay",
+    "prompt": "Write a essay in English regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-25",
+    "languageCode": "en",
+    "type": "Email",
+    "prompt": "Write a email in English regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-26",
+    "languageCode": "en",
+    "type": "Letter",
+    "prompt": "Write a letter in English regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-27",
+    "languageCode": "en",
+    "type": "Application",
+    "prompt": "Write a application in English regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-28",
+    "languageCode": "en",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in English regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-29",
+    "languageCode": "en",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in English regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-en-30",
+    "languageCode": "en",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in English regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in English.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-31",
+    "languageCode": "es",
+    "type": "Email",
+    "prompt": "Write a email in Spanish regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-32",
+    "languageCode": "es",
+    "type": "Letter",
+    "prompt": "Write a letter in Spanish regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-33",
+    "languageCode": "es",
+    "type": "Application",
+    "prompt": "Write a application in Spanish regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-34",
+    "languageCode": "es",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Spanish regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-35",
+    "languageCode": "es",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Spanish regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-36",
+    "languageCode": "es",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Spanish regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-37",
+    "languageCode": "es",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Spanish regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-38",
+    "languageCode": "es",
+    "type": "Essay",
+    "prompt": "Write a essay in Spanish regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-39",
+    "languageCode": "es",
+    "type": "Email",
+    "prompt": "Write a email in Spanish regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-40",
+    "languageCode": "es",
+    "type": "Letter",
+    "prompt": "Write a letter in Spanish regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-41",
+    "languageCode": "es",
+    "type": "Application",
+    "prompt": "Write a application in Spanish regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-42",
+    "languageCode": "es",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Spanish regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-43",
+    "languageCode": "es",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Spanish regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-44",
+    "languageCode": "es",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Spanish regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-45",
+    "languageCode": "es",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Spanish regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-46",
+    "languageCode": "es",
+    "type": "Essay",
+    "prompt": "Write a essay in Spanish regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-47",
+    "languageCode": "es",
+    "type": "Email",
+    "prompt": "Write a email in Spanish regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-48",
+    "languageCode": "es",
+    "type": "Letter",
+    "prompt": "Write a letter in Spanish regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-49",
+    "languageCode": "es",
+    "type": "Application",
+    "prompt": "Write a application in Spanish regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-50",
+    "languageCode": "es",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Spanish regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-51",
+    "languageCode": "es",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Spanish regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-52",
+    "languageCode": "es",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Spanish regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-53",
+    "languageCode": "es",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Spanish regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-54",
+    "languageCode": "es",
+    "type": "Essay",
+    "prompt": "Write a essay in Spanish regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-55",
+    "languageCode": "es",
+    "type": "Email",
+    "prompt": "Write a email in Spanish regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-56",
+    "languageCode": "es",
+    "type": "Letter",
+    "prompt": "Write a letter in Spanish regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-57",
+    "languageCode": "es",
+    "type": "Application",
+    "prompt": "Write a application in Spanish regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-58",
+    "languageCode": "es",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Spanish regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-59",
+    "languageCode": "es",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Spanish regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-es-60",
+    "languageCode": "es",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Spanish regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Spanish.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-61",
+    "languageCode": "fr",
+    "type": "Email",
+    "prompt": "Write a email in French regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-62",
+    "languageCode": "fr",
+    "type": "Letter",
+    "prompt": "Write a letter in French regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-63",
+    "languageCode": "fr",
+    "type": "Application",
+    "prompt": "Write a application in French regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-64",
+    "languageCode": "fr",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in French regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-65",
+    "languageCode": "fr",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in French regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-66",
+    "languageCode": "fr",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in French regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-67",
+    "languageCode": "fr",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in French regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-68",
+    "languageCode": "fr",
+    "type": "Essay",
+    "prompt": "Write a essay in French regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-69",
+    "languageCode": "fr",
+    "type": "Email",
+    "prompt": "Write a email in French regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-70",
+    "languageCode": "fr",
+    "type": "Letter",
+    "prompt": "Write a letter in French regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-71",
+    "languageCode": "fr",
+    "type": "Application",
+    "prompt": "Write a application in French regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-72",
+    "languageCode": "fr",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in French regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-73",
+    "languageCode": "fr",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in French regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-74",
+    "languageCode": "fr",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in French regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-75",
+    "languageCode": "fr",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in French regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-76",
+    "languageCode": "fr",
+    "type": "Essay",
+    "prompt": "Write a essay in French regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-77",
+    "languageCode": "fr",
+    "type": "Email",
+    "prompt": "Write a email in French regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-78",
+    "languageCode": "fr",
+    "type": "Letter",
+    "prompt": "Write a letter in French regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-79",
+    "languageCode": "fr",
+    "type": "Application",
+    "prompt": "Write a application in French regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-80",
+    "languageCode": "fr",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in French regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-81",
+    "languageCode": "fr",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in French regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-82",
+    "languageCode": "fr",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in French regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-83",
+    "languageCode": "fr",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in French regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-84",
+    "languageCode": "fr",
+    "type": "Essay",
+    "prompt": "Write a essay in French regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-85",
+    "languageCode": "fr",
+    "type": "Email",
+    "prompt": "Write a email in French regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-86",
+    "languageCode": "fr",
+    "type": "Letter",
+    "prompt": "Write a letter in French regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-87",
+    "languageCode": "fr",
+    "type": "Application",
+    "prompt": "Write a application in French regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-88",
+    "languageCode": "fr",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in French regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-89",
+    "languageCode": "fr",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in French regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-fr-90",
+    "languageCode": "fr",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in French regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in French.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-91",
+    "languageCode": "de",
+    "type": "Email",
+    "prompt": "Write a email in German regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-92",
+    "languageCode": "de",
+    "type": "Letter",
+    "prompt": "Write a letter in German regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-93",
+    "languageCode": "de",
+    "type": "Application",
+    "prompt": "Write a application in German regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-94",
+    "languageCode": "de",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in German regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-95",
+    "languageCode": "de",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in German regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-96",
+    "languageCode": "de",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in German regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-97",
+    "languageCode": "de",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in German regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-98",
+    "languageCode": "de",
+    "type": "Essay",
+    "prompt": "Write a essay in German regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-99",
+    "languageCode": "de",
+    "type": "Email",
+    "prompt": "Write a email in German regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-100",
+    "languageCode": "de",
+    "type": "Letter",
+    "prompt": "Write a letter in German regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-101",
+    "languageCode": "de",
+    "type": "Application",
+    "prompt": "Write a application in German regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-102",
+    "languageCode": "de",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in German regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-103",
+    "languageCode": "de",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in German regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-104",
+    "languageCode": "de",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in German regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-105",
+    "languageCode": "de",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in German regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-106",
+    "languageCode": "de",
+    "type": "Essay",
+    "prompt": "Write a essay in German regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-107",
+    "languageCode": "de",
+    "type": "Email",
+    "prompt": "Write a email in German regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-108",
+    "languageCode": "de",
+    "type": "Letter",
+    "prompt": "Write a letter in German regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-109",
+    "languageCode": "de",
+    "type": "Application",
+    "prompt": "Write a application in German regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-110",
+    "languageCode": "de",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in German regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-111",
+    "languageCode": "de",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in German regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-112",
+    "languageCode": "de",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in German regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-113",
+    "languageCode": "de",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in German regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-114",
+    "languageCode": "de",
+    "type": "Essay",
+    "prompt": "Write a essay in German regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-115",
+    "languageCode": "de",
+    "type": "Email",
+    "prompt": "Write a email in German regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-116",
+    "languageCode": "de",
+    "type": "Letter",
+    "prompt": "Write a letter in German regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-117",
+    "languageCode": "de",
+    "type": "Application",
+    "prompt": "Write a application in German regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-118",
+    "languageCode": "de",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in German regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-119",
+    "languageCode": "de",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in German regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-de-120",
+    "languageCode": "de",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in German regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in German.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-121",
+    "languageCode": "it",
+    "type": "Email",
+    "prompt": "Write a email in Italian regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-122",
+    "languageCode": "it",
+    "type": "Letter",
+    "prompt": "Write a letter in Italian regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-123",
+    "languageCode": "it",
+    "type": "Application",
+    "prompt": "Write a application in Italian regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-124",
+    "languageCode": "it",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Italian regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-125",
+    "languageCode": "it",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Italian regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-126",
+    "languageCode": "it",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Italian regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-127",
+    "languageCode": "it",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Italian regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-128",
+    "languageCode": "it",
+    "type": "Essay",
+    "prompt": "Write a essay in Italian regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-129",
+    "languageCode": "it",
+    "type": "Email",
+    "prompt": "Write a email in Italian regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-130",
+    "languageCode": "it",
+    "type": "Letter",
+    "prompt": "Write a letter in Italian regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-131",
+    "languageCode": "it",
+    "type": "Application",
+    "prompt": "Write a application in Italian regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-132",
+    "languageCode": "it",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Italian regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-133",
+    "languageCode": "it",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Italian regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-134",
+    "languageCode": "it",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Italian regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-135",
+    "languageCode": "it",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Italian regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-136",
+    "languageCode": "it",
+    "type": "Essay",
+    "prompt": "Write a essay in Italian regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-137",
+    "languageCode": "it",
+    "type": "Email",
+    "prompt": "Write a email in Italian regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-138",
+    "languageCode": "it",
+    "type": "Letter",
+    "prompt": "Write a letter in Italian regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-139",
+    "languageCode": "it",
+    "type": "Application",
+    "prompt": "Write a application in Italian regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-140",
+    "languageCode": "it",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Italian regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-141",
+    "languageCode": "it",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Italian regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-142",
+    "languageCode": "it",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Italian regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-143",
+    "languageCode": "it",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Italian regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-144",
+    "languageCode": "it",
+    "type": "Essay",
+    "prompt": "Write a essay in Italian regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-145",
+    "languageCode": "it",
+    "type": "Email",
+    "prompt": "Write a email in Italian regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-146",
+    "languageCode": "it",
+    "type": "Letter",
+    "prompt": "Write a letter in Italian regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-147",
+    "languageCode": "it",
+    "type": "Application",
+    "prompt": "Write a application in Italian regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-148",
+    "languageCode": "it",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Italian regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-149",
+    "languageCode": "it",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Italian regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-it-150",
+    "languageCode": "it",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Italian regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Italian.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-151",
+    "languageCode": "pt",
+    "type": "Email",
+    "prompt": "Write a email in Portuguese regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-152",
+    "languageCode": "pt",
+    "type": "Letter",
+    "prompt": "Write a letter in Portuguese regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-153",
+    "languageCode": "pt",
+    "type": "Application",
+    "prompt": "Write a application in Portuguese regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-154",
+    "languageCode": "pt",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Portuguese regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-155",
+    "languageCode": "pt",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Portuguese regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-156",
+    "languageCode": "pt",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Portuguese regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-157",
+    "languageCode": "pt",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Portuguese regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-158",
+    "languageCode": "pt",
+    "type": "Essay",
+    "prompt": "Write a essay in Portuguese regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-159",
+    "languageCode": "pt",
+    "type": "Email",
+    "prompt": "Write a email in Portuguese regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-160",
+    "languageCode": "pt",
+    "type": "Letter",
+    "prompt": "Write a letter in Portuguese regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-161",
+    "languageCode": "pt",
+    "type": "Application",
+    "prompt": "Write a application in Portuguese regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-162",
+    "languageCode": "pt",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Portuguese regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-163",
+    "languageCode": "pt",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Portuguese regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-164",
+    "languageCode": "pt",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Portuguese regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-165",
+    "languageCode": "pt",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Portuguese regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-166",
+    "languageCode": "pt",
+    "type": "Essay",
+    "prompt": "Write a essay in Portuguese regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-167",
+    "languageCode": "pt",
+    "type": "Email",
+    "prompt": "Write a email in Portuguese regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-168",
+    "languageCode": "pt",
+    "type": "Letter",
+    "prompt": "Write a letter in Portuguese regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-169",
+    "languageCode": "pt",
+    "type": "Application",
+    "prompt": "Write a application in Portuguese regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-170",
+    "languageCode": "pt",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Portuguese regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-171",
+    "languageCode": "pt",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Portuguese regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-172",
+    "languageCode": "pt",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Portuguese regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-173",
+    "languageCode": "pt",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Portuguese regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-174",
+    "languageCode": "pt",
+    "type": "Essay",
+    "prompt": "Write a essay in Portuguese regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-175",
+    "languageCode": "pt",
+    "type": "Email",
+    "prompt": "Write a email in Portuguese regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-176",
+    "languageCode": "pt",
+    "type": "Letter",
+    "prompt": "Write a letter in Portuguese regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-177",
+    "languageCode": "pt",
+    "type": "Application",
+    "prompt": "Write a application in Portuguese regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-178",
+    "languageCode": "pt",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Portuguese regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-179",
+    "languageCode": "pt",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Portuguese regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-pt-180",
+    "languageCode": "pt",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Portuguese regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Portuguese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-181",
+    "languageCode": "hi",
+    "type": "Email",
+    "prompt": "Write a email in Hindi regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-182",
+    "languageCode": "hi",
+    "type": "Letter",
+    "prompt": "Write a letter in Hindi regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-183",
+    "languageCode": "hi",
+    "type": "Application",
+    "prompt": "Write a application in Hindi regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-184",
+    "languageCode": "hi",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Hindi regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-185",
+    "languageCode": "hi",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Hindi regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-186",
+    "languageCode": "hi",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Hindi regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-187",
+    "languageCode": "hi",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Hindi regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-188",
+    "languageCode": "hi",
+    "type": "Essay",
+    "prompt": "Write a essay in Hindi regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-189",
+    "languageCode": "hi",
+    "type": "Email",
+    "prompt": "Write a email in Hindi regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-190",
+    "languageCode": "hi",
+    "type": "Letter",
+    "prompt": "Write a letter in Hindi regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-191",
+    "languageCode": "hi",
+    "type": "Application",
+    "prompt": "Write a application in Hindi regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-192",
+    "languageCode": "hi",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Hindi regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-193",
+    "languageCode": "hi",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Hindi regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-194",
+    "languageCode": "hi",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Hindi regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-195",
+    "languageCode": "hi",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Hindi regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-196",
+    "languageCode": "hi",
+    "type": "Essay",
+    "prompt": "Write a essay in Hindi regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-197",
+    "languageCode": "hi",
+    "type": "Email",
+    "prompt": "Write a email in Hindi regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-198",
+    "languageCode": "hi",
+    "type": "Letter",
+    "prompt": "Write a letter in Hindi regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-199",
+    "languageCode": "hi",
+    "type": "Application",
+    "prompt": "Write a application in Hindi regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-200",
+    "languageCode": "hi",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Hindi regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-201",
+    "languageCode": "hi",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Hindi regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-202",
+    "languageCode": "hi",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Hindi regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-203",
+    "languageCode": "hi",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Hindi regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-204",
+    "languageCode": "hi",
+    "type": "Essay",
+    "prompt": "Write a essay in Hindi regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-205",
+    "languageCode": "hi",
+    "type": "Email",
+    "prompt": "Write a email in Hindi regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-206",
+    "languageCode": "hi",
+    "type": "Letter",
+    "prompt": "Write a letter in Hindi regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-207",
+    "languageCode": "hi",
+    "type": "Application",
+    "prompt": "Write a application in Hindi regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-208",
+    "languageCode": "hi",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Hindi regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-209",
+    "languageCode": "hi",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Hindi regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-hi-210",
+    "languageCode": "hi",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Hindi regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Hindi.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-211",
+    "languageCode": "te",
+    "type": "Email",
+    "prompt": "Write a email in Telugu regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-212",
+    "languageCode": "te",
+    "type": "Letter",
+    "prompt": "Write a letter in Telugu regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-213",
+    "languageCode": "te",
+    "type": "Application",
+    "prompt": "Write a application in Telugu regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-214",
+    "languageCode": "te",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Telugu regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-215",
+    "languageCode": "te",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Telugu regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-216",
+    "languageCode": "te",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Telugu regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-217",
+    "languageCode": "te",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Telugu regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-218",
+    "languageCode": "te",
+    "type": "Essay",
+    "prompt": "Write a essay in Telugu regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-219",
+    "languageCode": "te",
+    "type": "Email",
+    "prompt": "Write a email in Telugu regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-220",
+    "languageCode": "te",
+    "type": "Letter",
+    "prompt": "Write a letter in Telugu regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-221",
+    "languageCode": "te",
+    "type": "Application",
+    "prompt": "Write a application in Telugu regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-222",
+    "languageCode": "te",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Telugu regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-223",
+    "languageCode": "te",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Telugu regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-224",
+    "languageCode": "te",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Telugu regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-225",
+    "languageCode": "te",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Telugu regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-226",
+    "languageCode": "te",
+    "type": "Essay",
+    "prompt": "Write a essay in Telugu regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-227",
+    "languageCode": "te",
+    "type": "Email",
+    "prompt": "Write a email in Telugu regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-228",
+    "languageCode": "te",
+    "type": "Letter",
+    "prompt": "Write a letter in Telugu regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-229",
+    "languageCode": "te",
+    "type": "Application",
+    "prompt": "Write a application in Telugu regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-230",
+    "languageCode": "te",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Telugu regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-231",
+    "languageCode": "te",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Telugu regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-232",
+    "languageCode": "te",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Telugu regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-233",
+    "languageCode": "te",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Telugu regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-234",
+    "languageCode": "te",
+    "type": "Essay",
+    "prompt": "Write a essay in Telugu regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-235",
+    "languageCode": "te",
+    "type": "Email",
+    "prompt": "Write a email in Telugu regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-236",
+    "languageCode": "te",
+    "type": "Letter",
+    "prompt": "Write a letter in Telugu regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-237",
+    "languageCode": "te",
+    "type": "Application",
+    "prompt": "Write a application in Telugu regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-238",
+    "languageCode": "te",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Telugu regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-239",
+    "languageCode": "te",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Telugu regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-te-240",
+    "languageCode": "te",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Telugu regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Telugu.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-241",
+    "languageCode": "kn",
+    "type": "Email",
+    "prompt": "Write a email in Kannada regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-242",
+    "languageCode": "kn",
+    "type": "Letter",
+    "prompt": "Write a letter in Kannada regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-243",
+    "languageCode": "kn",
+    "type": "Application",
+    "prompt": "Write a application in Kannada regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-244",
+    "languageCode": "kn",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Kannada regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-245",
+    "languageCode": "kn",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Kannada regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-246",
+    "languageCode": "kn",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Kannada regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-247",
+    "languageCode": "kn",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Kannada regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-248",
+    "languageCode": "kn",
+    "type": "Essay",
+    "prompt": "Write a essay in Kannada regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-249",
+    "languageCode": "kn",
+    "type": "Email",
+    "prompt": "Write a email in Kannada regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-250",
+    "languageCode": "kn",
+    "type": "Letter",
+    "prompt": "Write a letter in Kannada regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-251",
+    "languageCode": "kn",
+    "type": "Application",
+    "prompt": "Write a application in Kannada regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-252",
+    "languageCode": "kn",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Kannada regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-253",
+    "languageCode": "kn",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Kannada regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-254",
+    "languageCode": "kn",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Kannada regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-255",
+    "languageCode": "kn",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Kannada regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-256",
+    "languageCode": "kn",
+    "type": "Essay",
+    "prompt": "Write a essay in Kannada regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-257",
+    "languageCode": "kn",
+    "type": "Email",
+    "prompt": "Write a email in Kannada regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-258",
+    "languageCode": "kn",
+    "type": "Letter",
+    "prompt": "Write a letter in Kannada regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-259",
+    "languageCode": "kn",
+    "type": "Application",
+    "prompt": "Write a application in Kannada regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-260",
+    "languageCode": "kn",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Kannada regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-261",
+    "languageCode": "kn",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Kannada regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-262",
+    "languageCode": "kn",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Kannada regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-263",
+    "languageCode": "kn",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Kannada regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-264",
+    "languageCode": "kn",
+    "type": "Essay",
+    "prompt": "Write a essay in Kannada regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-265",
+    "languageCode": "kn",
+    "type": "Email",
+    "prompt": "Write a email in Kannada regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-266",
+    "languageCode": "kn",
+    "type": "Letter",
+    "prompt": "Write a letter in Kannada regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-267",
+    "languageCode": "kn",
+    "type": "Application",
+    "prompt": "Write a application in Kannada regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-268",
+    "languageCode": "kn",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Kannada regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-269",
+    "languageCode": "kn",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Kannada regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-kn-270",
+    "languageCode": "kn",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Kannada regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Kannada.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-271",
+    "languageCode": "ja",
+    "type": "Email",
+    "prompt": "Write a email in Japanese regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-272",
+    "languageCode": "ja",
+    "type": "Letter",
+    "prompt": "Write a letter in Japanese regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-273",
+    "languageCode": "ja",
+    "type": "Application",
+    "prompt": "Write a application in Japanese regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-274",
+    "languageCode": "ja",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Japanese regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-275",
+    "languageCode": "ja",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Japanese regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-276",
+    "languageCode": "ja",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Japanese regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-277",
+    "languageCode": "ja",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Japanese regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-278",
+    "languageCode": "ja",
+    "type": "Essay",
+    "prompt": "Write a essay in Japanese regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-279",
+    "languageCode": "ja",
+    "type": "Email",
+    "prompt": "Write a email in Japanese regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-280",
+    "languageCode": "ja",
+    "type": "Letter",
+    "prompt": "Write a letter in Japanese regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-281",
+    "languageCode": "ja",
+    "type": "Application",
+    "prompt": "Write a application in Japanese regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-282",
+    "languageCode": "ja",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Japanese regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-283",
+    "languageCode": "ja",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Japanese regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-284",
+    "languageCode": "ja",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Japanese regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-285",
+    "languageCode": "ja",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Japanese regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-286",
+    "languageCode": "ja",
+    "type": "Essay",
+    "prompt": "Write a essay in Japanese regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-287",
+    "languageCode": "ja",
+    "type": "Email",
+    "prompt": "Write a email in Japanese regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-288",
+    "languageCode": "ja",
+    "type": "Letter",
+    "prompt": "Write a letter in Japanese regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-289",
+    "languageCode": "ja",
+    "type": "Application",
+    "prompt": "Write a application in Japanese regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-290",
+    "languageCode": "ja",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Japanese regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-291",
+    "languageCode": "ja",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Japanese regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-292",
+    "languageCode": "ja",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Japanese regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-293",
+    "languageCode": "ja",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Japanese regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-294",
+    "languageCode": "ja",
+    "type": "Essay",
+    "prompt": "Write a essay in Japanese regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-295",
+    "languageCode": "ja",
+    "type": "Email",
+    "prompt": "Write a email in Japanese regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-296",
+    "languageCode": "ja",
+    "type": "Letter",
+    "prompt": "Write a letter in Japanese regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-297",
+    "languageCode": "ja",
+    "type": "Application",
+    "prompt": "Write a application in Japanese regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-298",
+    "languageCode": "ja",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Japanese regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-299",
+    "languageCode": "ja",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Japanese regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ja-300",
+    "languageCode": "ja",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Japanese regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Japanese.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-301",
+    "languageCode": "ko",
+    "type": "Email",
+    "prompt": "Write a email in Korean regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-302",
+    "languageCode": "ko",
+    "type": "Letter",
+    "prompt": "Write a letter in Korean regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-303",
+    "languageCode": "ko",
+    "type": "Application",
+    "prompt": "Write a application in Korean regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-304",
+    "languageCode": "ko",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Korean regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-305",
+    "languageCode": "ko",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Korean regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-306",
+    "languageCode": "ko",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Korean regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-307",
+    "languageCode": "ko",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Korean regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-308",
+    "languageCode": "ko",
+    "type": "Essay",
+    "prompt": "Write a essay in Korean regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-309",
+    "languageCode": "ko",
+    "type": "Email",
+    "prompt": "Write a email in Korean regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-310",
+    "languageCode": "ko",
+    "type": "Letter",
+    "prompt": "Write a letter in Korean regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-311",
+    "languageCode": "ko",
+    "type": "Application",
+    "prompt": "Write a application in Korean regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-312",
+    "languageCode": "ko",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Korean regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-313",
+    "languageCode": "ko",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Korean regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-314",
+    "languageCode": "ko",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Korean regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-315",
+    "languageCode": "ko",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Korean regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-316",
+    "languageCode": "ko",
+    "type": "Essay",
+    "prompt": "Write a essay in Korean regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-317",
+    "languageCode": "ko",
+    "type": "Email",
+    "prompt": "Write a email in Korean regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-318",
+    "languageCode": "ko",
+    "type": "Letter",
+    "prompt": "Write a letter in Korean regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-319",
+    "languageCode": "ko",
+    "type": "Application",
+    "prompt": "Write a application in Korean regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-320",
+    "languageCode": "ko",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Korean regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-321",
+    "languageCode": "ko",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Korean regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-322",
+    "languageCode": "ko",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Korean regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-323",
+    "languageCode": "ko",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Korean regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-324",
+    "languageCode": "ko",
+    "type": "Essay",
+    "prompt": "Write a essay in Korean regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-325",
+    "languageCode": "ko",
+    "type": "Email",
+    "prompt": "Write a email in Korean regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-326",
+    "languageCode": "ko",
+    "type": "Letter",
+    "prompt": "Write a letter in Korean regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-327",
+    "languageCode": "ko",
+    "type": "Application",
+    "prompt": "Write a application in Korean regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-328",
+    "languageCode": "ko",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Korean regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-329",
+    "languageCode": "ko",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Korean regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-ko-330",
+    "languageCode": "ko",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Korean regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Korean.",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-331",
+    "languageCode": "zh",
+    "type": "Email",
+    "prompt": "Write a email in Chinese (Mandarin) regarding scenario #1.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-332",
+    "languageCode": "zh",
+    "type": "Letter",
+    "prompt": "Write a letter in Chinese (Mandarin) regarding scenario #2.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-333",
+    "languageCode": "zh",
+    "type": "Application",
+    "prompt": "Write a application in Chinese (Mandarin) regarding scenario #3.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-334",
+    "languageCode": "zh",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Chinese (Mandarin) regarding scenario #4.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-335",
+    "languageCode": "zh",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Chinese (Mandarin) regarding scenario #5.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-336",
+    "languageCode": "zh",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Chinese (Mandarin) regarding scenario #6.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-337",
+    "languageCode": "zh",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Chinese (Mandarin) regarding scenario #7.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-338",
+    "languageCode": "zh",
+    "type": "Essay",
+    "prompt": "Write a essay in Chinese (Mandarin) regarding scenario #8.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-339",
+    "languageCode": "zh",
+    "type": "Email",
+    "prompt": "Write a email in Chinese (Mandarin) regarding scenario #9.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-340",
+    "languageCode": "zh",
+    "type": "Letter",
+    "prompt": "Write a letter in Chinese (Mandarin) regarding scenario #10.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-341",
+    "languageCode": "zh",
+    "type": "Application",
+    "prompt": "Write a application in Chinese (Mandarin) regarding scenario #11.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-342",
+    "languageCode": "zh",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Chinese (Mandarin) regarding scenario #12.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-343",
+    "languageCode": "zh",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Chinese (Mandarin) regarding scenario #13.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-344",
+    "languageCode": "zh",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Chinese (Mandarin) regarding scenario #14.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-345",
+    "languageCode": "zh",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Chinese (Mandarin) regarding scenario #15.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-346",
+    "languageCode": "zh",
+    "type": "Essay",
+    "prompt": "Write a essay in Chinese (Mandarin) regarding scenario #16.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-347",
+    "languageCode": "zh",
+    "type": "Email",
+    "prompt": "Write a email in Chinese (Mandarin) regarding scenario #17.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-348",
+    "languageCode": "zh",
+    "type": "Letter",
+    "prompt": "Write a letter in Chinese (Mandarin) regarding scenario #18.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-349",
+    "languageCode": "zh",
+    "type": "Application",
+    "prompt": "Write a application in Chinese (Mandarin) regarding scenario #19.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-350",
+    "languageCode": "zh",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Chinese (Mandarin) regarding scenario #20.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-351",
+    "languageCode": "zh",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Chinese (Mandarin) regarding scenario #21.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-352",
+    "languageCode": "zh",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Chinese (Mandarin) regarding scenario #22.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-353",
+    "languageCode": "zh",
+    "type": "Diary Writing",
+    "prompt": "Write a diary writing in Chinese (Mandarin) regarding scenario #23.",
+    "sampleAnswer": "Model diary writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-354",
+    "languageCode": "zh",
+    "type": "Essay",
+    "prompt": "Write a essay in Chinese (Mandarin) regarding scenario #24.",
+    "sampleAnswer": "Model essay demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-355",
+    "languageCode": "zh",
+    "type": "Email",
+    "prompt": "Write a email in Chinese (Mandarin) regarding scenario #25.",
+    "sampleAnswer": "Model email demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-356",
+    "languageCode": "zh",
+    "type": "Letter",
+    "prompt": "Write a letter in Chinese (Mandarin) regarding scenario #26.",
+    "sampleAnswer": "Model letter demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-357",
+    "languageCode": "zh",
+    "type": "Application",
+    "prompt": "Write a application in Chinese (Mandarin) regarding scenario #27.",
+    "sampleAnswer": "Model application demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-358",
+    "languageCode": "zh",
+    "type": "Paragraph Writing",
+    "prompt": "Write a paragraph writing in Chinese (Mandarin) regarding scenario #28.",
+    "sampleAnswer": "Model paragraph writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-359",
+    "languageCode": "zh",
+    "type": "Story Writing",
+    "prompt": "Write a story writing in Chinese (Mandarin) regarding scenario #29.",
+    "sampleAnswer": "Model story writing demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  },
+  {
+    "id": "writing-zh-360",
+    "languageCode": "zh",
+    "type": "Picture Description",
+    "prompt": "Write a picture description in Chinese (Mandarin) regarding scenario #30.",
+    "sampleAnswer": "Model picture description demonstrating rich vocabulary and proper paragraph structure in Chinese (Mandarin).",
+    "rubric": "Evaluates vocabulary richness, grammatical accuracy, structural coherence, and tone."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cat-greetings",
+    "key": "Greetings",
+    "name": "Greetings & Social Etiquette",
+    "icon": "wave",
+    "group": "Basics"
+  },
+  {
+    "id": "cat-introductions",
+    "key": "Introductions",
+    "name": "Introductions & Personal Info",
+    "icon": "user-check",
+    "group": "Basics"
+  },
+  {
+    "id": "cat-family",
+    "key": "Family",
+    "name": "Family & Relationships",
+    "icon": "heart",
+    "group": "People"
+  },
+  {
+    "id": "cat-business",
+    "key": "Business",
+    "name": "Business & Commerce",
+    "icon": "briefcase",
+    "group": "Professional"
+  },
+  {
+    "id": "cat-tech",
+    "key": "Technology",
+    "name": "Technology & Artificial Intelligence",
+    "icon": "cpu",
+    "group": "Professional"
+  },
+  {
+    "id": "cat-food",
+    "key": "Food",
+    "name": "Food, Dining & Culinary Arts",
+    "icon": "utensils",
+    "group": "Lifestyle"
+  },
+  {
+    "id": "cat-travel",
+    "key": "Travel",
+    "name": "Travel, Metro & Aviation",
+    "icon": "plane",
+    "group": "Travel"
+  },
+  {
+    "id": "cat-medical",
+    "key": "Medical Terms",
+    "name": "Medical Terms & Healthcare",
+    "icon": "activity",
+    "group": "Health"
+  },
+  {
+    "id": "cat-nature",
+    "key": "Nature",
+    "name": "Nature, Climate & Environment",
+    "icon": "sun",
+    "group": "Environment"
+  },
+  {
+    "id": "cat-education",
+    "key": "Education",
+    "name": "Education & Academics",
+    "icon": "book-open",
+    "group": "Academics"
+  },
+  {
+    "id": "cat-culture",
+    "key": "Culture",
+    "name": "Culture, Arts & Entertainment",
+    "icon": "music",
+    "group": "Lifestyle"
+  },
+  {
+    "id": "cat-legal",
+    "key": "Legal Terms",
+    "name": "Legal & Public Administration",
+    "icon": "shield",
+    "group": "Professional"
+  }
+]

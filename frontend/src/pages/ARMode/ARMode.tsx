@@ -1,147 +1,422 @@
-import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import { useApp } from '../../context/AppContext';
-import { arWords } from '../../data/mockData';
+import { apiUrl } from '../../lib/api';
+import { ARAnalysisResult } from '../../types';
+
+const languageLabels: Record<string, string> = {
+  en: 'English',
+  english: 'English',
+  es: 'Spanish',
+  spanish: 'Spanish',
+  fr: 'French',
+  french: 'French',
+  de: 'German',
+  german: 'German',
+  hi: 'Hindi',
+  hindi: 'Hindi',
+  te: 'Telugu',
+  telugu: 'Telugu',
+  kn: 'Kannada',
+  kannada: 'Kannada',
+  ml: 'Malayalam',
+  malayalam: 'Malayalam'
+};
+
+const browserSpeechLang: Record<string, string> = {
+  en: 'en-US',
+  es: 'es-ES',
+  fr: 'fr-FR',
+  de: 'de-DE',
+  hi: 'hi-IN',
+  te: 'te-IN',
+  kn: 'kn-IN',
+  ml: 'ml-IN'
+};
+
+const normalizeLanguageCode = (value: string | undefined | null, fallback: string) => {
+  const normalized = String(value || fallback).trim().toLowerCase();
+  const aliases: Record<string, string> = {
+    english: 'en',
+    spanish: 'es',
+    french: 'fr',
+    german: 'de',
+    hindi: 'hi',
+    telugu: 'te',
+    kannada: 'kn',
+    malayalam: 'ml'
+  };
+  return aliases[normalized] || normalized || fallback;
+};
+
+const getLanguageLabel = (value: string | undefined | null, fallback: string) =>
+  languageLabels[normalizeLanguageCode(value, fallback)] || String(value || fallback).toUpperCase();
+
+const speakText = (text: string, languageCode: string) => {
+  if (!text || !('speechSynthesis' in window)) return;
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = browserSpeechLang[normalizeLanguageCode(languageCode, 'en')] || normalizeLanguageCode(languageCode, 'en');
+  utterance.rate = 0.92;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utterance);
+};
 
 const ARMode: React.FC = () => {
-  const [isScanning, setIsScanning] = useState(false);
-  const [detectedWord, setDetectedWord] = useState<typeof arWords[0] | null>(null);
-  const { addXP } = useApp();
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const streamRef = useRef<MediaStream | null>(null);
+  const startRequestRef = useRef(0);
+  const hasAwardedXPRef = useRef(false);
+  const [cameraReady, setCameraReady] = useState(false);
+  const [isStartingCamera, setIsStartingCamera] = useState(false);
+  const [isAnalyzing, setIsAnalyzing] = useState(false);
+  const [analysis, setAnalysis] = useState<ARAnalysisResult | null>(null);
+  const [cameraError, setCameraError] = useState('');
+  const [analysisError, setAnalysisError] = useState('');
+  const { addXP, preferredLanguage, user } = useApp();
 
-  useEffect(() => {
-    if (isScanning) {
-      const timer = setTimeout(() => {
-        const randomWord = arWords[Math.floor(Math.random() * arWords.length)];
-        setDetectedWord(randomWord);
-        setIsScanning(false);
-      }, 3000);
-      return () => clearTimeout(timer);
+  const learningLanguageCode = useMemo(
+    () => normalizeLanguageCode(user?.learningLanguage || preferredLanguage, 'es'),
+    [preferredLanguage, user?.learningLanguage]
+  );
+  const nativeLanguageCode = useMemo(
+    () => normalizeLanguageCode(user?.nativeLanguage || 'en', 'en'),
+    [user?.nativeLanguage]
+  );
+
+  const startCamera = async () => {
+    const requestId = startRequestRef.current + 1;
+    startRequestRef.current = requestId;
+
+    try {
+      setIsStartingCamera(true);
+      setCameraError('');
+      setCameraReady(false);
+
+      if (streamRef.current) {
+        streamRef.current.getTracks().forEach((track) => track.stop());
+        streamRef.current = null;
+      }
+
+      if (videoRef.current) {
+        videoRef.current.pause();
+        videoRef.current.srcObject = null;
+      }
+
+      const stream = await navigator.mediaDevices.getUserMedia({
+        video: {
+          facingMode: { ideal: 'environment' },
+          width: { ideal: 1280 },
+          height: { ideal: 720 }
+        },
+        audio: false
+      });
+
+      if (requestId !== startRequestRef.current) {
+        stream.getTracks().forEach((track) => track.stop());
+        return;
+      }
+
+      streamRef.current = stream;
+      if (videoRef.current) {
+        const video = videoRef.current;
+        await new Promise<void>((resolve) => {
+          const markReady = () => {
+            video.removeEventListener('loadedmetadata', markReady);
+            resolve();
+          };
+
+          video.addEventListener('loadedmetadata', markReady, { once: true });
+          video.srcObject = stream;
+
+          if (video.readyState >= 1) {
+            markReady();
+          }
+        });
+
+        try {
+          await video.play();
+        } catch (error) {
+          const domError = error as DOMException;
+          if (domError?.name !== 'AbortError') {
+            throw error;
+          }
+        }
+      }
+
+      if (requestId === startRequestRef.current) {
+        setCameraReady(true);
+      }
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Camera access was denied.';
+      setCameraError(`Unable to start the camera. ${message}`);
+      setCameraReady(false);
+    } finally {
+      setIsStartingCamera(false);
     }
-  }, [isScanning]);
-
-  const handleStartScan = () => {
-    setDetectedWord(null);
-    setIsScanning(true);
   };
 
-  const handlePractice = () => {
-    if (detectedWord) {
-      addXP(15);
+  useEffect(() => {
+    startCamera();
+
+    return () => {
+      startRequestRef.current += 1;
+      if (streamRef.current) {
+        streamRef.current.getTracks().forEach((track) => track.stop());
+      }
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+    };
+  }, []);
+
+  const captureFrame = () => {
+    const video = videoRef.current;
+    const canvas = canvasRef.current;
+
+    if (!video || !canvas || !video.videoWidth || !video.videoHeight) {
+      return null;
+    }
+
+    const maxDimension = 640;
+    const scale = Math.min(1, maxDimension / Math.max(video.videoWidth, video.videoHeight));
+    canvas.width = Math.max(1, Math.round(video.videoWidth * scale));
+    canvas.height = Math.max(1, Math.round(video.videoHeight * scale));
+
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+
+    ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    return canvas.toDataURL('image/jpeg', 0.72);
+  };
+
+  const handleAnalyze = async () => {
+    const image = captureFrame();
+    if (!image) {
+      setAnalysisError('The camera frame is not ready yet. Please wait a moment and try again.');
+      return;
+    }
+
+    try {
+      setIsAnalyzing(true);
+      setAnalysisError('');
+
+      const token = localStorage.getItem('token');
+      const response = await fetch(apiUrl('/api/ar/analyze'), {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(token ? { Authorization: `Bearer ${token}` } : {})
+        },
+        body: JSON.stringify({
+          image,
+          learningLanguage: learningLanguageCode,
+          nativeLanguage: nativeLanguageCode
+        })
+      });
+
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        throw new Error(data?.message || 'Object recognition failed.');
+      }
+
+      setAnalysis(data.result || null);
+
+      if (!hasAwardedXPRef.current) {
+        hasAwardedXPRef.current = true;
+        await addXP(20);
+      }
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Object recognition failed.';
+      setAnalysisError(message);
+    } finally {
+      setIsAnalyzing(false);
     }
   };
 
   return (
-    <div className="min-h-[calc(100vh-7rem)]">
-      {/* Header */}
-      <div className="mb-6">
-        <h1 className="text-2xl font-display font-bold text-gray-800 dark:text-white">
-          AR Mode
-        </h1>
+    <div className="min-h-[calc(100vh-7rem)] space-y-6">
+      <div className="mb-2">
+        <h1 className="text-2xl font-display font-bold text-gray-800 dark:text-white">AR Mode</h1>
         <p className="text-gray-500 dark:text-gray-400">
-          Point camera at objects to translate
+          Use the camera to detect an object and learn it in {getLanguageLabel(learningLanguageCode, 'es')} and{' '}
+          {getLanguageLabel(nativeLanguageCode, 'en')}.
         </p>
       </div>
 
-      {/* AR Camera View */}
-      <div className="relative aspect-[3/4] rounded-3xl overflow-hidden bg-gray-900 mb-6">
-        {/* Camera Frame */}
-        <div className="absolute inset-0 bg-gradient-to-b from-gray-800 to-gray-900">
-          {/* Scanning Grid */}
-          {isScanning && (
+      <div className="relative aspect-[3/4] overflow-hidden rounded-3xl bg-slate-950 shadow-2xl">
+        <video ref={videoRef} className="h-full w-full object-cover" autoPlay muted playsInline />
+        <canvas ref={canvasRef} className="hidden" />
+
+        {!cameraReady && (
+          <div className="absolute inset-0 flex items-center justify-center bg-slate-950/90 p-6 text-center">
+            <div>
+              <p className="font-semibold text-white">{isStartingCamera ? 'Starting camera...' : 'Camera not active'}</p>
+              <p className="mt-2 text-sm text-slate-300">
+                Allow camera permission so SpeakAR can capture the object in front of you.
+              </p>
+            </div>
+          </div>
+        )}
+
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute inset-6 rounded-[2rem] border border-white/20" />
+          <div className="absolute inset-10">
+            <div className="absolute left-0 top-0 h-10 w-10 rounded-tl-2xl border-l-4 border-t-4 border-cyan-400" />
+            <div className="absolute right-0 top-0 h-10 w-10 rounded-tr-2xl border-r-4 border-t-4 border-cyan-400" />
+            <div className="absolute bottom-0 left-0 h-10 w-10 rounded-bl-2xl border-b-4 border-l-4 border-cyan-400" />
+            <div className="absolute bottom-0 right-0 h-10 w-10 rounded-br-2xl border-b-4 border-r-4 border-cyan-400" />
+          </div>
+
+          {isAnalyzing && (
             <div className="absolute inset-0">
-              <div className="absolute inset-0 border-2 border-primary-500/30 animate-pulse" />
-              <div className="absolute inset-0 grid grid-cols-3 grid-rows-3">
-                {[...Array(9)].map((_, i) => (
-                  <div key={i} className="border border-white/10" />
+              <div className="absolute inset-0 bg-cyan-500/10 backdrop-blur-[1px]" />
+              <div className="absolute inset-0 grid grid-cols-3 grid-rows-4">
+                {Array.from({ length: 12 }).map((_, index) => (
+                  <div key={index} className="border border-white/10" />
                 ))}
               </div>
-              {/* Scanning Line */}
               <motion.div
-                className="absolute left-0 right-0 h-0.5 bg-primary-500"
-                animate={{ top: ['20%', '80%', '20%'] }}
-                transition={{ duration: 2, repeat: Infinity }}
+                className="absolute left-8 right-8 h-1 rounded-full bg-cyan-300 shadow-[0_0_30px_rgba(103,232,249,0.9)]"
+                animate={{ top: ['18%', '78%', '18%'] }}
+                transition={{ duration: 2.1, repeat: Infinity, ease: 'easeInOut' }}
               />
             </div>
           )}
+        </div>
 
-          {/* Corner Markers */}
-          <div className="absolute inset-8">
-            <div className="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-primary-500 rounded-tl-lg" />
-            <div className="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-primary-500 rounded-tr-lg" />
-            <div className="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-primary-500 rounded-bl-lg" />
-            <div className="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-primary-500 rounded-br-lg" />
+        <div className="absolute left-4 right-4 top-4 flex items-center justify-between">
+          <button
+            type="button"
+            onClick={startCamera}
+            className="rounded-full bg-black/45 px-4 py-2 text-sm font-medium text-white backdrop-blur"
+          >
+            Restart Camera
+          </button>
+          <div className="rounded-full bg-black/45 px-4 py-2 text-sm text-white backdrop-blur">
+            {cameraReady ? 'Camera live' : 'Camera waiting'}
           </div>
         </div>
 
-        {/* Detected Word Overlay */}
         <AnimatePresence>
-          {detectedWord && (
+          {analysis && !isAnalyzing && (
             <motion.div
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.8 }}
-              className="absolute bottom-8 left-4 right-4"
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: 18 }}
+              className="absolute bottom-4 left-4 right-4"
             >
-              <div className="bg-black/70 backdrop-blur-lg rounded-2xl p-6 text-center">
-                <span className="text-sm text-gray-400 mb-2 block">{detectedWord.category}</span>
-                <h2 className="text-4xl font-display font-bold text-white mb-2">
-                  {detectedWord.word}
-                </h2>
-                <p className="text-2xl text-primary-400 mb-2">
-                  {detectedWord.translation}
-                </p>
-                <p className="text-gray-400 italic">
-                  {detectedWord.pronunciation}
-                </p>
+              <div className="rounded-3xl bg-black/72 p-5 text-white backdrop-blur-xl">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <p className="text-xs uppercase tracking-[0.24em] text-cyan-200">{analysis.category}</p>
+                    <h2 className="mt-2 font-display text-3xl font-bold">{analysis.objectName}</h2>
+                  </div>
+                  <div className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs text-slate-100">
+                    {Math.round(analysis.confidence * 100)}% match
+                  </div>
+                </div>
+                <p className="mt-3 text-sm leading-6 text-slate-200">{analysis.description}</p>
               </div>
             </motion.div>
           )}
         </AnimatePresence>
-
-        {/* Top Controls */}
-        <div className="absolute top-4 left-4 right-4 flex justify-between items-center">
-          <button className="w-10 h-10 rounded-full bg-black/50 backdrop-blur flex items-center justify-center text-white">
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-            </svg>
-          </button>
-          <div className="px-3 py-1 bg-black/50 backdrop-blur rounded-full text-white text-sm">
-            🔴 Camera Active
-          </div>
-          <button className="w-10 h-10 rounded-full bg-black/50 backdrop-blur flex items-center justify-center text-white">
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
-            </svg>
-          </button>
-        </div>
       </div>
 
-      {/* Action Button */}
-      {detectedWord ? (
+      <div className="grid gap-3 sm:grid-cols-2">
         <button
-          onClick={handlePractice}
-          className="w-full py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-semibold rounded-2xl shadow-lg hover:shadow-xl transition-all"
+          type="button"
+          onClick={handleAnalyze}
+          disabled={!cameraReady || isAnalyzing}
+          className="w-full rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 px-5 py-4 font-semibold text-white shadow-lg transition disabled:cursor-not-allowed disabled:opacity-55"
         >
-          Practice This Word (+15 XP)
+          {isAnalyzing ? 'Predicting object...' : 'Capture and Predict'}
         </button>
-      ) : (
         <button
-          onClick={handleStartScan}
-          disabled={isScanning}
-          className="w-full py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-semibold rounded-2xl shadow-lg hover:shadow-xl transition-all disabled:opacity-50"
+          type="button"
+          onClick={() => {
+            setAnalysis(null);
+            setAnalysisError('');
+          }}
+          className="w-full rounded-2xl border border-slate-200 bg-white px-5 py-4 font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
         >
-          {isScanning ? 'Scanning...' : 'Start Scanning'}
+          Clear Result
         </button>
+      </div>
+
+      {cameraError && <div className="card border border-red-200 p-4 text-sm text-red-600 dark:border-red-900/50 dark:text-red-300">{cameraError}</div>}
+      {analysisError && <div className="card border border-amber-200 p-4 text-sm text-amber-700 dark:border-amber-900/50 dark:text-amber-300">{analysisError}</div>}
+
+      {analysis && (
+        <div className="grid gap-4 lg:grid-cols-2">
+          <div className="card p-5">
+            <div className="flex items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-500 dark:text-gray-400">
+                  Learning Language
+                </p>
+                <h3 className="mt-1 font-display text-2xl font-bold text-gray-900 dark:text-white">
+                  {analysis.learningLanguage.label}
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => speakText(analysis.learningLanguage.word, analysis.learningLanguage.code)}
+                className="rounded-full bg-cyan-100 px-3 py-2 text-sm font-medium text-cyan-700 dark:bg-cyan-950/60 dark:text-cyan-200"
+              >
+                Speak
+              </button>
+            </div>
+            <p className="mt-4 font-display text-4xl font-bold text-gray-900 dark:text-white">
+              {analysis.learningLanguage.word}
+            </p>
+            {analysis.learningLanguage.pronunciation && (
+              <p className="mt-1 text-sm italic text-gray-500 dark:text-gray-400">{analysis.learningLanguage.pronunciation}</p>
+            )}
+            <p className="mt-4 text-sm leading-6 text-gray-600 dark:text-gray-300">{analysis.learningLanguage.shortDescription}</p>
+            <div className="mt-4 rounded-2xl bg-slate-50 p-4 text-sm text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+              {analysis.learningLanguage.example}
+            </div>
+          </div>
+
+          <div className="card p-5">
+            <div className="flex items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-500 dark:text-gray-400">
+                  Known Language
+                </p>
+                <h3 className="mt-1 font-display text-2xl font-bold text-gray-900 dark:text-white">
+                  {analysis.nativeLanguage.label}
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => speakText(analysis.nativeLanguage.word, analysis.nativeLanguage.code)}
+                className="rounded-full bg-slate-100 px-3 py-2 text-sm font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              >
+                Speak
+              </button>
+            </div>
+            <p className="mt-4 font-display text-4xl font-bold text-gray-900 dark:text-white">
+              {analysis.nativeLanguage.word}
+            </p>
+            {analysis.nativeLanguage.pronunciation && (
+              <p className="mt-1 text-sm italic text-gray-500 dark:text-gray-400">{analysis.nativeLanguage.pronunciation}</p>
+            )}
+            <p className="mt-4 text-sm leading-6 text-gray-600 dark:text-gray-300">{analysis.nativeLanguage.shortDescription}</p>
+            <div className="mt-4 rounded-2xl bg-slate-50 p-4 text-sm text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+              {analysis.nativeLanguage.example}
+            </div>
+          </div>
+        </div>
       )}
 
-      {/* Tips */}
-      <div className="mt-6 card p-4">
-        <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Tips</h3>
-        <ul className="text-sm text-gray-500 dark:text-gray-400 space-y-2">
-          <li>• Ensure good lighting for better detection</li>
-          <li>• Point camera at everyday objects</li>
-          <li>• Hold device steady for 2-3 seconds</li>
+      <div className="card p-4">
+        <h3 className="font-semibold text-gray-800 dark:text-white">Tips</h3>
+        <ul className="mt-3 space-y-2 text-sm text-gray-500 dark:text-gray-400">
+          <li>Place one main object near the center of the frame.</li>
+          <li>Use good lighting and avoid strong blur for better prediction.</li>
+          <li>The AR prediction route needs either `OPENAI_API_KEY` or `OLLAMA_VISION_MODEL` configured in `backend/.env`.</li>
         </ul>
       </div>
     </div>

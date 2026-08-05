@@ -1,0 +1,47 @@
+{
+  "title": "English to French Basics",
+  "description": "Starter lessons for greetings and simple phrases.",
+  "isPublished": true,
+  "fromLanguage": {
+    "code": "en",
+    "name": "English",
+    "script": "Latin"
+  },
+  "toLanguage": {
+    "code": "fr",
+    "name": "French",
+    "script": "Latin"
+  },
+  "units": [
+    {
+      "order": 1,
+      "title": "Greetings",
+      "description": "Common beginner greetings.",
+      "lessons": [
+        {
+          "order": 1,
+          "title": "Hello and Bye",
+          "description": "Learn hello and goodbye variants.",
+          "exercises": [
+            {
+              "order": 1,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Hello' in French?",
+              "choices": ["Bonjour", "Merci", "Pardon", "S'il vous plait"],
+              "answer": "Bonjour",
+              "xp": 10
+            },
+            {
+              "order": 2,
+              "type": "fill_blank",
+              "prompt": "Complete: Au ____",
+              "choices": [],
+              "answer": "revoir",
+              "xp": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

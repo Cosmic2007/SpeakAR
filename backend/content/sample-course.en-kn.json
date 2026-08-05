@@ -1,0 +1,134 @@
+{
+  "title": "English to Kannada Basics",
+  "description": "Starter lessons for everyday Kannada.",
+  "isPublished": true,
+  "fromLanguage": {
+    "code": "en",
+    "name": "English",
+    "script": "Latin"
+  },
+  "toLanguage": {
+    "code": "kn",
+    "name": "Kannada",
+    "script": "Kannada"
+  },
+  "units": [
+    {
+      "order": 1,
+      "title": "Greetings and Essentials",
+      "description": "Basic words and polite expressions.",
+      "lessons": [
+        {
+          "order": 1,
+          "title": "Greetings",
+          "description": "Hello, goodbye, and common phrases.",
+          "exercises": [
+            {
+              "order": 1,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Hello' in Kannada?",
+              "choices": ["ನಮಸ್ಕಾರ", "ಧನ್ಯವಾದಗಳು", "ಕ್ಷಮಿಸಿ", "ದಯವಿಟ್ಟು"],
+              "answer": "ನಮಸ್ಕಾರ",
+              "xp": 10
+            },
+            {
+              "order": 2,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Thank you' in Kannada?",
+              "choices": ["ನಮಸ್ಕಾರ", "ಧನ್ಯವಾದಗಳು", "ಹೌದು", "ಇಲ್ಲ"],
+              "answer": "ಧನ್ಯವಾದಗಳು",
+              "xp": 10
+            },
+            {
+              "order": 3,
+              "type": "fill_blank",
+              "prompt": "Complete: ದಯ_____ (Please)",
+              "choices": [],
+              "answer": "ವಿಟ್ಟು",
+              "xp": 10
+            },
+            {
+              "order": 4,
+              "type": "translate_text",
+              "prompt": "Translate to Kannada: Sorry",
+              "choices": [],
+              "answer": "ಕ್ಷಮಿಸಿ",
+              "xp": 12
+            },
+            {
+              "order": 5,
+              "type": "translate_text",
+              "prompt": "Translate to Kannada: Yes",
+              "choices": [],
+              "answer": "ಹೌದು",
+              "xp": 10
+            },
+            {
+              "order": 6,
+              "type": "translate_text",
+              "prompt": "Translate to Kannada: No",
+              "choices": [],
+              "answer": "ಇಲ್ಲ",
+              "xp": 10
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "title": "People and Daily Words",
+          "description": "Family and daily-use basics.",
+          "exercises": [
+            {
+              "order": 1,
+              "type": "mcq_meaning",
+              "prompt": "Choose Kannada for 'Mother'",
+              "choices": ["ತಾಯಿ", "ತಂದೆ", "ಅಣ್ಣ", "ತಂಗಿ"],
+              "answer": "ತಾಯಿ",
+              "xp": 10
+            },
+            {
+              "order": 2,
+              "type": "mcq_meaning",
+              "prompt": "Choose Kannada for 'Father'",
+              "choices": ["ತಾಯಿ", "ತಂದೆ", "ಅಕ್ಕ", "ತಮ್ಮ"],
+              "answer": "ತಂದೆ",
+              "xp": 10
+            },
+            {
+              "order": 3,
+              "type": "translate_text",
+              "prompt": "Translate to Kannada: Water",
+              "choices": [],
+              "answer": "ನೀರು",
+              "xp": 10
+            },
+            {
+              "order": 4,
+              "type": "translate_text",
+              "prompt": "Translate to Kannada: Food",
+              "choices": [],
+              "answer": "ಊಟ",
+              "xp": 10
+            },
+            {
+              "order": 5,
+              "type": "fill_blank",
+              "prompt": "Complete: ಶುಭ _____ (Good morning)",
+              "choices": [],
+              "answer": "ಬೆಳಗ್ಗೆ",
+              "xp": 12
+            },
+            {
+              "order": 6,
+              "type": "mcq_meaning",
+              "prompt": "How do you say 'Good night' in Kannada?",
+              "choices": ["ಶುಭ ರಾತ್ರಿ", "ಶುಭ ಸಂಜೆ", "ಶುಭ ಬೆಳಗ್ಗೆ", "ನಮಸ್ಕಾರ"],
+              "answer": "ಶುಭ ರಾತ್ರಿ",
+              "xp": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

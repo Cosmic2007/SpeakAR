@@ -1,15 +1,28 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useApp } from '../../context/AppContext';
-import { languages } from '../../data/mockData';
 import { apiUrl } from '../../lib/api';
+
+type LanguageOption = {
+  code: string;
+  name: string;
+};
+
+const fallbackLanguages: LanguageOption[] = [
+  { code: 'en', name: 'English' },
+  { code: 'fr', name: 'French' },
+  { code: 'kn', name: 'Kannada' },
+  { code: 'hi', name: 'Hindi' },
+  { code: 'te', name: 'Telugu' }
+];
 
 const Settings: React.FC = () => {
   const navigate = useNavigate();
-  const { settings, updateSettings, user, setUser } = useApp();
+  const { settings, updateSettings, user, setUser, setPreferredLanguage } = useApp();
   const [username, setUsername] = useState('');
   const [learningLanguage, setLearningLanguage] = useState('es');
   const [nativeLanguage, setNativeLanguage] = useState('en');
+  const [languages, setLanguages] = useState<LanguageOption[]>(fallbackLanguages);
   const [savingProfile, setSavingProfile] = useState(false);
   const [profileMessage, setProfileMessage] = useState('');
   const [profileError, setProfileError] = useState('');
@@ -20,6 +33,43 @@ const Settings: React.FC = () => {
     setLearningLanguage(user.learningLanguage || 'es');
     setNativeLanguage(user.nativeLanguage || 'en');
   }, [user]);
+
+  useEffect(() => {
+    const fetchLanguages = async () => {
+      try {
+        const response = await fetch(apiUrl('/api/languages'));
+        if (!response.ok) {
+          return;
+        }
+
+        const data = await response.json();
+        if (!Array.isArray(data?.languages)) {
+          return;
+        }
+
+        const nextLanguages = data.languages
+          .map((lang: { code?: string; name?: string }) => ({
+            code: String(lang.code || '').toLowerCase().trim(),
+            name: String(lang.name || '').trim()
+          }))
+          .filter((lang: LanguageOption) => lang.code && lang.name);
+
+        if (nextLanguages.length > 0) {
+          const merged = [...fallbackLanguages];
+          for (const lang of nextLanguages) {
+            if (!merged.find((item) => item.code === lang.code)) {
+              merged.push(lang);
+            }
+          }
+          setLanguages(merged);
+        }
+      } catch {
+        // Keep fallback list if request fails.
+      }
+    };
+
+    fetchLanguages();
+  }, []);
 
   const saveProfile = async () => {
     if (!user) return;
@@ -62,6 +112,7 @@ const Settings: React.FC = () => {
 
       const data = await response.json();
       setUser(data.user);
+      setPreferredLanguage((data.user.learningLanguage || learningLanguage) as any);
       updateSettings({ language: data.user.learningLanguage || learningLanguage });
       setProfileMessage('Profile updated successfully.');
     } catch (error) {
@@ -114,7 +165,7 @@ const Settings: React.FC = () => {
             >
               {languages.map((lang) => (
                 <option key={lang.code} value={lang.code}>
-                  {lang.flag} {lang.name}
+                  {lang.name}
                 </option>
               ))}
             </select>
@@ -131,7 +182,7 @@ const Settings: React.FC = () => {
             >
               {languages.map((lang) => (
                 <option key={lang.code} value={lang.code}>
-                  {lang.flag} {lang.name}
+                  {lang.name}
                 </option>
               ))}
             </select>

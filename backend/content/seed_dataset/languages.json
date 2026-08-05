@@ -1,0 +1,122 @@
+[
+  {
+    "id": "lang-en",
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "flag": "🇬🇧",
+    "script": "Latin",
+    "ttsCode": "en-US",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-es",
+    "code": "es",
+    "name": "Spanish",
+    "nativeName": "Español",
+    "flag": "🇪🇸",
+    "script": "Latin",
+    "ttsCode": "es-ES",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-fr",
+    "code": "fr",
+    "name": "French",
+    "nativeName": "Français",
+    "flag": "🇫🇷",
+    "script": "Latin",
+    "ttsCode": "fr-FR",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-de",
+    "code": "de",
+    "name": "German",
+    "nativeName": "Deutsch",
+    "flag": "🇩🇪",
+    "script": "Latin",
+    "ttsCode": "de-DE",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-it",
+    "code": "it",
+    "name": "Italian",
+    "nativeName": "Italiano",
+    "flag": "🇮🇹",
+    "script": "Latin",
+    "ttsCode": "it-IT",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-pt",
+    "code": "pt",
+    "name": "Portuguese",
+    "nativeName": "Português",
+    "flag": "🇵🇹",
+    "script": "Latin",
+    "ttsCode": "pt-PT",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-hi",
+    "code": "hi",
+    "name": "Hindi",
+    "nativeName": "हिन्दी",
+    "flag": "🇮🇳",
+    "script": "Devanagari",
+    "ttsCode": "hi-IN",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-te",
+    "code": "te",
+    "name": "Telugu",
+    "nativeName": "తెలుగు",
+    "flag": "🇮🇳",
+    "script": "Telugu",
+    "ttsCode": "te-IN",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-kn",
+    "code": "kn",
+    "name": "Kannada",
+    "nativeName": "ಕನ್ನಡ",
+    "flag": "🇮🇳",
+    "script": "Kannada",
+    "ttsCode": "kn-IN",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-ja",
+    "code": "ja",
+    "name": "Japanese",
+    "nativeName": "日本語",
+    "flag": "🇯🇵",
+    "script": "Kanji / Kana",
+    "ttsCode": "ja-JP",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-ko",
+    "code": "ko",
+    "name": "Korean",
+    "nativeName": "한국어",
+    "flag": "🇰🇷",
+    "script": "Hangul",
+    "ttsCode": "ko-KR",
+    "direction": "ltr"
+  },
+  {
+    "id": "lang-zh",
+    "code": "zh",
+    "name": "Chinese (Mandarin)",
+    "nativeName": "中文",
+    "flag": "🇨🇳",
+    "script": "Simplified Chinese",
+    "ttsCode": "zh-CN",
+    "direction": "ltr"
+  }
+]

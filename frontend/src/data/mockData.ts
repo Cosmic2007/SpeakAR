@@ -240,16 +240,20 @@ export const botResponses: string[] = [
 
 export const quickActions = [
   { id: '1', title: 'Vocabulary', icon: 'book', color: 'bg-blue-500', path: '/vocabulary' },
-  { id: '2', title: 'AR Mode', icon: 'camera', color: 'bg-purple-500', path: '/ar-mode' },
-  { id: '3', title: 'Pronunciation', icon: 'microphone', color: 'bg-green-500', path: '/pronunciation' },
-  { id: '4', title: 'Chat Practice', icon: 'message', color: 'bg-orange-500', path: '/chat' }
+  { id: '2', title: 'Exercises', icon: 'book', color: 'bg-indigo-500', path: '/practice' },
+  { id: '3', title: 'AR Mode', icon: 'camera', color: 'bg-purple-500', path: '/ar-mode' },
+  { id: '4', title: 'Pronunciation', icon: 'microphone', color: 'bg-green-500', path: '/pronunciation' },
+  { id: '5', title: 'Chat Practice', icon: 'message', color: 'bg-orange-500', path: '/chat' }
 ];
 
 export const languages = [
   { code: 'es', name: 'Spanish', flag: '🇪🇸' },
+  { code: 'hi', name: 'Hindi', flag: '🇮🇳' },
+  { code: 'te', name: 'Telugu', flag: '🇮🇳' },
   { code: 'fr', name: 'French', flag: '🇫🇷' },
   { code: 'de', name: 'German', flag: '🇩🇪' },
   { code: 'it', name: 'Italian', flag: '🇮🇹' },
+  { code: 'kn', name: 'Kannada', flag: '🇮🇳' },
   { code: 'pt', name: 'Portuguese', flag: '🇵🇹' },
   { code: 'ja', name: 'Japanese', flag: '🇯🇵' },
   { code: 'zh', name: 'Chinese', flag: '🇨🇳' },
