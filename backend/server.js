@@ -4,7 +4,8 @@ const authRoutes = require("./routes/auth");
 const learningRoutes = require("./routes/learning");
 const ttsRoutes = require("./routes/tts");
 const chatRoutes = require("./routes/chat");
-const arRoutes = require("./routes/ar");
+const arRoutes = require("./routes/arRoutes");
+const arVisionRoutes = require("./routes/ar");
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
@@ -19,6 +20,7 @@ app.use("/api", learningRoutes);
 app.use("/api", ttsRoutes);
 app.use("/api/chat", chatRoutes);
 app.use("/api/ar", arRoutes);
+app.use("/api/ar/vision", arVisionRoutes);
 
 // MongoDB connection with automatic fallback
 const MONGO_URI = process.env.MONGO_URI || "mongodb://127.0.0.1:27017/speakar";

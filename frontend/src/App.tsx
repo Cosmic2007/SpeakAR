@@ -46,6 +46,7 @@ function App() {
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/vocabulary" element={<Vocabulary />} />
         <Route path="/ar-mode" element={<ARMode />} />
+        <Route path="/ar-learning" element={<ARMode />} />
         <Route path="/pronunciation" element={<Pronunciation />} />
         <Route path="/practice" element={<Practice />} />
         <Route path="/chat" element={<ChatPractice />} />
