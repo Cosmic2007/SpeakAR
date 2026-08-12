@@ -1,6 +1,7 @@
 const ARObject = require("../models/ARObject");
 const User = require("../models/user");
-const { normalizeLanguageKey, getObjectTranslation } = require("../services/translationService");
+const ARLearningEvent = require("../models/ARLearningEvent");
+const { normalizeLanguageKey, getObjectTranslation, buildLocalizedExample } = require("../services/translationService");
 
 /**
  * GET /api/ar/:object
@@ -24,26 +25,33 @@ const getARObject = async (req, res) => {
     if (!arData) {
       // Partial search fallback
       arData = await ARObject.findOne({
-        $or: [{ imageLabel: new RegExp(rawObject, "i") }, { objectName: new RegExp(rawObject, "i") }]
+        $or: [{ imageLabel: new RegExp(`^${rawObject}`, "i") }, { objectName: new RegExp(`^${rawObject}`, "i") }]
       });
     }
 
-    const translatedWord = arData?.translations?.[targetLang] || getObjectTranslation(rawObject, targetLang);
+    // Filter out dummy placeholder data from db
+    const dbTranslation = arData?.translations?.[targetLang];
+    const isDummyTranslation = !dbTranslation || /^Objet\s+\d+/i.test(dbTranslation) || dbTranslation.includes("(");
+    const translatedWord = isDummyTranslation ? getObjectTranslation(rawObject, targetLang) : dbTranslation;
+
+    const dbExample = arData?.exampleSentence;
+    const isDummyExample = !dbExample || /Point camera to detect/i.test(dbExample);
+    const exampleSentence = isDummyExample ? buildLocalizedExample(translatedWord, targetLang) : dbExample;
 
     const responseCard = {
-      objectName: arData?.objectName || rawObject.charAt(0).toUpperCase() + rawObject.slice(1),
-      category: arData?.category || "Everyday Objects",
+      objectName: rawObject.charAt(0).toUpperCase() + rawObject.slice(1),
+      category: arData?.category && !arData.category.includes("Home") ? arData.category : "Everyday Objects",
       targetLanguage: targetLang,
       translation: translatedWord,
-      ipa: arData?.ipa || `/${rawObject.toLowerCase()}/`,
-      pronunciation: arData?.pronunciation || translatedWord,
-      difficulty: arData?.difficulty || "A1",
-      xp: arData?.xp || 20,
-      exampleSentence: arData?.exampleSentence || `This is a ${rawObject.toLowerCase()}.`,
-      audioFile: arData?.audioFile || `audio_${targetLang}_${rawObject.toLowerCase()}.mp3`,
-      imageLabel: arData?.imageLabel || rawObject.toLowerCase(),
-      confidenceThreshold: arData?.confidenceThreshold || 0.65,
-      boundingBoxColor: arData?.boundingBoxColor || "#4CAF50"
+      ipa: `/${rawObject.toLowerCase()}/`,
+      pronunciation: translatedWord,
+      difficulty: "A1",
+      xp: 20,
+      exampleSentence: exampleSentence,
+      audioFile: `audio_${targetLang}_${rawObject.toLowerCase()}.mp3`,
+      imageLabel: rawObject.toLowerCase(),
+      confidenceThreshold: 0.60,
+      boundingBoxColor: "#4CAF50"
     };
 
     return res.json({ success: true, data: responseCard });
@@ -55,38 +63,68 @@ const getARObject = async (req, res) => {
 
 /**
  * POST /api/ar/learn
- * Record learned AR vocabulary item, award XP, and save progress history
+ * Record learned AR vocabulary item, award XP, and save progress history with Anti-Farming
  */
 const recordARLearning = async (req, res) => {
   try {
-    const { objectName, targetLanguage, xpEarned = 20 } = req.body;
-    const userId = req.user?.id || req.user?._id;
+    const { objectName, targetLanguage, xpEarned = 20, confidence = 0.85, userId: bodyUserId } = req.body;
+    const userId = req.user?.id || req.user?._id || req.userId || bodyUserId;
 
     if (!objectName) {
       return res.status(400).json({ message: "objectName is required." });
     }
 
-    let updatedUser = null;
+    const cleanObject = String(objectName).trim().toLowerCase();
+    const cleanLang = normalizeLanguageKey(targetLanguage);
+
+    let finalXp = Number(xpEarned);
+    let alreadyLearned = false;
+
     if (userId) {
+      // Anti-Farming XP Check: prevent duplicate XP farming for same user + object + language
+      const existingEvent = await ARLearningEvent.findOne({
+        userId,
+        objectClass: cleanObject,
+        targetLanguage: cleanLang
+      });
+
+      if (existingEvent) {
+        alreadyLearned = true;
+        finalXp = 0;
+      } else {
+        // Record new learning event
+        await ARLearningEvent.create({
+          userId,
+          objectClass: cleanObject,
+          targetLanguage: cleanLang,
+          translatedWord: getObjectTranslation(cleanObject, cleanLang),
+          confidence: Number(confidence),
+          xpAwarded: finalXp,
+          source: "AR"
+        });
+      }
+
+      // Update User XP only if first time learned
       const user = await User.findById(userId);
-      if (user) {
-        user.totalXP = (user.streak || 0) + Number(xpEarned);
-        user.currentXP = (user.currentXP || 0) + Number(xpEarned);
+      if (user && finalXp > 0) {
+        user.totalXP = (user.totalXP || 0) + finalXp;
+        user.currentXP = (user.currentXP || 0) + finalXp;
         const nextLevelXP = user.xpToNextLevel || 100;
         if (user.currentXP >= nextLevelXP) {
           user.level = (user.level || 1) + 1;
           user.currentXP = user.currentXP % nextLevelXP;
         }
         await user.save();
-        updatedUser = user;
       }
     }
 
     return res.json({
       success: true,
-      message: `Successfully learned '${objectName}'!`,
-      xpEarned: Number(xpEarned),
-      user: updatedUser
+      message: alreadyLearned
+        ? `'${objectName}' was already learned previously.`
+        : `Successfully learned '${objectName}'!`,
+      xpEarned: finalXp,
+      alreadyLearned
     });
   } catch (error) {
     console.error("Error recording AR learning:", error);

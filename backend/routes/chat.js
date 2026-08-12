@@ -9,7 +9,7 @@ const OPENAI_MODEL = process.env.OPENAI_MODEL || "gpt-4o-mini";
 const OLLAMA_BASE_URL = process.env.OLLAMA_BASE_URL || "http://127.0.0.1:11434";
 const OLLAMA_MODEL = process.env.OLLAMA_MODEL || "llama3:8b";
 const STRICT_AI_TRANSLATION = String(process.env.STRICT_AI_TRANSLATION || "false").toLowerCase() === "true";
-const OLLAMA_TIMEOUT_MS = Number(process.env.OLLAMA_TIMEOUT_MS || 45000);
+const OLLAMA_TIMEOUT_MS = Number(process.env.OLLAMA_TIMEOUT_MS || 120000);
 const OPENAI_TIMEOUT_MS = Number(process.env.OPENAI_TIMEOUT_MS || 30000);
 const AI_UNAVAILABLE_MESSAGE =
   "AI provider unavailable. Using built-in tutor guidance until OPENAI_API_KEY is configured or Ollama is running.";
@@ -138,41 +138,71 @@ const fetchWithTimeout = async (url, options, timeoutMs) => {
   }
 };
 
-const buildSystemPrompt = ({ level, language, topic, mode }) => `You are SpeakAR AI Tutor, a friendly and encouraging language coach.
+const buildSystemPrompt = ({ level, language, topic, mode }) => {
+  const lang = String(language || "Spanish").trim();
+  const lowerLang = lang.toLowerCase();
 
-User level: ${level}
-Target language: ${language}
-Conversation mode: ${mode}
-Learning topic: ${topic}
+  let exPhrase = "Un té más, por favor.";
+  let exExp = "'Un té más' means one more tea, and 'por favor' means please in Spanish.";
+  let exWord = "té";
+  let exMeaning = "tea";
+  let exFollowUp = "¿Quieres pedir un té de menta?";
 
-STRICT RULES:
-- Respond primarily in the target language.
-- Be warm and supportive.
-- If the sentence is wrong:
-  1. Gently correct it with the fully corrected sentence in target language.
-  2. Explain briefly why.
-- If the user writes in a different language than the target language:
-  - Translate the full meaning into natural target-language sentence.
-  - Put that translated sentence in "correction".
-- If correct:
-  - Praise clearly.
-- Introduce exactly ONE new useful vocabulary word per reply.
-- Ask one follow-up question to continue conversation.
-- Keep responses concise but meaningful.
-- Do NOT repeat the same feedback patterns.
+  if (lowerLang.includes("french")) {
+    exPhrase = "Un thé encore, s'il vous plaît.";
+    exExp = "'Un thé' means a tea, and 's'il vous plaît' means please in French.";
+    exWord = "thé";
+    exMeaning = "tea";
+    exFollowUp = "Voulez-vous aussi un thé à la menthe ?";
+  } else if (lowerLang.includes("german")) {
+    exPhrase = "Nocheinen Tee, bitte.";
+    exExp = "'Nocheinen Tee' means one more tea, and 'bitte' means please in German.";
+    exWord = "Tee";
+    exMeaning = "tea";
+    exFollowUp = "Möchten Sie einen Pfefferminztee?";
+  } else if (lowerLang.includes("hindi")) {
+    exPhrase = "एक और चाय, कृपया।";
+    exExp = "'चाय' means tea, and 'कृपया' means please in Hindi.";
+    exWord = "चाय";
+    exMeaning = "tea";
+    exFollowUp = "क्या आप पुदीना चाय लेंगे?";
+  } else if (lowerLang.includes("italian")) {
+    exPhrase = "Un altro tè, per favore.";
+    exExp = "'Un altro tè' means one more tea, and 'per favore' means please in Italian.";
+    exWord = "tè";
+    exMeaning = "tea";
+    exFollowUp = "Vuoi anche un tè alla menta?";
+  }
 
-Return structured JSON only:
+  return `You are SpeakAR AI Tutor, an expert language tutor and conversation coach.
+
+TARGET LANGUAGE TO TEACH: ${lang}
+User Skill Level: ${level} (${mode})
+Topic: ${topic}
+
+CRITICAL RULES:
+1. ALL output ("praise", "correction", "explanation", "newWord", "followUp") MUST BE STRICTLY IN THE TARGET LANGUAGE: **${lang}**!
+2. NEVER respond in French or another language when the user selected ${lang}!
+3. ALWAYS TRANSLATE ANY ENGLISH USER INPUT INTO **${lang}**:
+   - Every English user message MUST be translated into natural ${lang} and returned in both "correction" and "praise"!
+   - Never return null for "correction" when the user writes in English.
+4. ACCURATELY TRANSLATE THE USER'S EXACT INTENT:
+   - "one more tea" -> "Un té más, por favor." (Spanish)
+   - "where is the nearest bus station" -> "¿Dónde está la estación de autobuses más cercana?" (Spanish)
+
+EXAMPLE RESPONSE FORMAT (Target Language: ${lang}):
 {
-  "praise": "string",
-  "correction": "string | null",
-  "explanation": "string | null",
+  "praise": "You can say: '${exPhrase}'",
+  "correction": "${exPhrase}",
+  "explanation": "${exExp}",
   "newWord": {
-    "word": "string",
-    "meaning": "string"
+    "word": "${exWord}",
+    "meaning": "${exMeaning}"
   },
-  "followUp": "string",
-  "xpEarned": 0
+  "followUp": "${exFollowUp}",
+  "xpEarned": 10
 }`;
+};
 
 const sanitizePayload = (payload, fallbackWord) => {
   const word = String(payload?.newWord?.word || fallbackWord.word).trim() || fallbackWord.word;
@@ -503,31 +533,74 @@ const fetchOpenAIReply = async ({ systemPrompt, history, message }) => {
   }
 };
 
+let activeOllamaModel = OLLAMA_MODEL;
+
+const getAvailableOllamaModel = async () => {
+  try {
+    const res = await fetchWithTimeout(`${OLLAMA_BASE_URL}/api/tags`, { method: "GET" }, 5000);
+    if (res.ok) {
+      const data = await res.json();
+      const models = data?.models || [];
+      if (models.length > 0) {
+        const found = models.find((m) => m.name === OLLAMA_MODEL || m.model === OLLAMA_MODEL);
+        if (found) return found.name || found.model;
+        console.log(`Configured Ollama model '${OLLAMA_MODEL}' not found. Falling back to installed model '${models[0].name}'.`);
+        return models[0].name || models[0].model;
+      }
+    }
+  } catch (err) {
+    console.warn("Could not fetch Ollama models list:", err.message);
+  }
+  return OLLAMA_MODEL;
+};
+
 const fetchOllamaReply = async ({ systemPrompt, history, message }) => {
   try {
-    const response = await fetchWithTimeout(`${OLLAMA_BASE_URL}/api/chat`, {
+    const targetModel = activeOllamaModel || OLLAMA_MODEL;
+    const makePayload = (modelName) => JSON.stringify({
+      model: modelName,
+      stream: false,
+      format: "json",
+      keep_alive: "30m",
+      options: {
+        temperature: 0.3,
+        num_predict: 250
+      },
+      messages: [
+        { role: "system", content: systemPrompt },
+        ...history,
+        { role: "user", content: message }
+      ]
+    });
+
+    let response = await fetchWithTimeout(`${OLLAMA_BASE_URL}/api/chat`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: OLLAMA_MODEL,
-        stream: false,
-        keep_alive: "30m",
-        options: {
-          temperature: 0.3,
-          num_predict: 180
-        },
-        messages: [
-          { role: "system", content: systemPrompt },
-          ...history,
-          { role: "user", content: message }
-        ]
-      })
+      body: makePayload(targetModel)
     }, OLLAMA_TIMEOUT_MS);
 
-    if (!response.ok) return null;
+    if (!response.ok && response.status === 404) {
+      const discoveredModel = await getAvailableOllamaModel();
+      if (discoveredModel && discoveredModel !== targetModel) {
+        activeOllamaModel = discoveredModel;
+        response = await fetchWithTimeout(`${OLLAMA_BASE_URL}/api/chat`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: makePayload(discoveredModel)
+        }, OLLAMA_TIMEOUT_MS);
+      }
+    }
+
+    if (!response.ok) {
+      const errText = await response.text().catch(() => "");
+      console.error(`Ollama chat API returned HTTP ${response.status}:`, errText);
+      return null;
+    }
+
     const data = await response.json();
     return parseJsonBlock(data?.message?.content || "");
-  } catch {
+  } catch (error) {
+    console.error("Ollama chat request failed:", error.message);
     return null;
   }
 };
@@ -592,15 +665,6 @@ router.post("/", authMiddleware, async (req, res) => {
 
     const aiUnavailable = !parsed;
     const tutorData = parsed ? sanitizePayload(parsed, fallbackWord) : fallback;
-    if (
-      correctionNeedsTranslation(language, message, tutorData.correction) &&
-      isLikelyEnglishInput(message) &&
-      language !== "english"
-    ) {
-      const forced = buildFallbackCorrection(language, message);
-      tutorData.correction = forced.correction;
-      tutorData.explanation = forced.explanation;
-    }
 
     const previousWord = suggestedWordByUser.get(req.userId);
     const usedSuggestedWord =

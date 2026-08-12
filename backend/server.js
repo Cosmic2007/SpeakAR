@@ -1,4 +1,5 @@
 const path = require("path");
+const { spawn } = require("child_process");
 require("dotenv").config({ path: path.join(__dirname, ".env") });
 const authRoutes = require("./routes/auth");
 const learningRoutes = require("./routes/learning");
@@ -21,6 +22,26 @@ app.use("/api", ttsRoutes);
 app.use("/api/chat", chatRoutes);
 app.use("/api/ar", arRoutes);
 app.use("/api/ar/vision", arVisionRoutes);
+
+// Auto-spawn Python YOLO11l Inference Service on port 5001 if not already active
+function ensureYoloServiceRunning() {
+  fetch("http://127.0.0.1:5001/health")
+    .then((r) => r.json())
+    .then((data) => {
+      console.log(`YOLO11l Service active on port 5001 (${data.model}, status: ${data.status})`);
+    })
+    .catch(() => {
+      console.log("Auto-starting Python YOLO11l Service on port 5001...");
+      const scriptPath = path.join(__dirname, "yolo_service.py");
+      const pyProcess = spawn("python", [scriptPath], {
+        stdio: "inherit",
+        detached: false
+      });
+      pyProcess.on("error", (err) => {
+        console.error("Failed to auto-start yolo_service.py:", err.message);
+      });
+    });
+}
 
 // MongoDB connection with automatic fallback
 const MONGO_URI = process.env.MONGO_URI || "mongodb://127.0.0.1:27017/speakar";
@@ -70,6 +91,7 @@ const PORT = process.env.PORT || 5000;
 if (!process.env.VERCEL) {
   app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
+    ensureYoloServiceRunning();
   });
 }
 

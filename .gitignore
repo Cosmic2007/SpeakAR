@@ -36,6 +36,10 @@ Thumbs.db
 *.swp
 *.swo
 
-# Archives
-*.zip
-*.msi
+# PyTorch model weights & Ultralytics runs
+*.pt
+*.onnx
+runs/
+__pycache__/
+*.pyc
+
